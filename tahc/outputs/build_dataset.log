@@ -1,0 +1,7 @@
+﻿penalty -> median section length: {0.25: 4.0, 0.5: 4.0, 0.75: 8.0, 1.0: 8.0, 1.5: 8.0, 2.0: 8.0, 3.0: 12.0, 4.0: 12.0}
+chosen penalty 0.75
+bins: {'den_edges': [19.0, 29.0, 38.0, 46.0, 56.0, 71.0], 'poly_edges': [3.375, 4.9375, 6.375, 8.0, 10.1875], 'reg_edges': [52.93333333333333, 56.45454545454545, 58.86363636363637, 61.225806451612904, 64.3731343283582]}
+removed as cross-split duplicates: {'valid': 216, 'test': 207}
+train {'static_train_tokens': 226179116, 'section_train_tokens': 234781252, 'lookahead_train_tokens': 245533922, 'train_pieces': 21639, 'train_artists': 5919, 'train_bars': 2150534, 'train_sections_median_len': 8.0}
+valid {'static_valid_tokens': 27535984, 'section_valid_tokens': 28568784, 'lookahead_valid_tokens': 29859784, 'valid_pieces': 2614, 'valid_artists': 696, 'valid_bars': 258200, 'valid_sections_median_len': 8.0}
+test {'static_test_tokens': 32029731, 'section_test_tokens': 33217891, 'lookahead_test_tokens': 34703091, 'test_pieces': 2941, 'test_artists': 768, 'test_bars': 297040, 'test_sections_median_len': 8.0}

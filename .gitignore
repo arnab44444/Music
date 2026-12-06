@@ -1,0 +1,26 @@
+# environment / tooling
+.venv/
+.claude/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# raw and derived datasets (Lakh MIDI / POP909 are not redistributed; rebuild with tahc/scripts)
+data/raw/
+data/pop909_raw/
+*.mid
+*.midi
+*.tar.gz
+*.zip
+*.npz
+*.pkl
+kaggle_stage/tahc-data/
+kaggle_stage/tahc-replication-data/
+
+# model checkpoints and bulky run artefacts
+*.pt
+tahc/outputs/runs_interrupted/
+tahc/outputs/kaggle_*/*/code/
+
+# third-party paper (cited, not redistributed)
+s44163-*.pdf

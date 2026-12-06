@@ -1,0 +1,129 @@
+[{"stream_name":"stdout","time":5.642106962,"data":"Sat Dec  5 20:43:36 2026       \n"}
+,{"stream_name":"stdout","time":5.642154937,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":5.642160307,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":5.642165272,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":5.64217054,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":5.64217586,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":5.64218126,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":5.642186703,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":5.673340111,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":5.673371156,"data":"| N/A   50C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":5.673376842,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":5.67338255,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":5.673388232,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":5.673393968,"data":"| N/A   54C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":5.673399564,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":5.673405183,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":5.674133426,"data":"\n"}
+,{"stream_name":"stdout","time":5.674151396,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":5.674161034,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":5.674166692,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":5.674172282,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":5.674177901,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":5.67575332,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":5.675768206,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":13.516688154,"data":"data_dir /kaggle/input/datasets/joytu4/tahc-music-data/dataset ['bin_centres.json', 'bins.json', 'cases.pkl', 'meta.json', 'pieces_test.pkl', 'tok_btc_test.npz', 'tok_btc_train.npz', 'tok_btc_valid.npz', 'tok_lookahead_test.npz', 'tok_lookahead_train.npz', 'tok_lookahead_valid.npz', 'tok_section_test.npz', 'tok_section_train.npz', 'tok_section_valid.npz', 'tok_static_test.npz', 'tok_static_train.npz', 'tok_static_valid.npz']\n"}
+,{"stream_name":"stdout","time":13.516894152999999,"data":"\u003e\u003e scripts/train.py --arch transformer --variant btc --seed 0 --steps 20000 --data /kaggle/input/datasets/joytu4/tahc-music-data/dataset --out /kaggle/working/runs --d_model 256 --n_layers 4 --n_heads 4\n"}
+,{"stream_name":"stdout","time":29.77041274,"data":"transformer_btc_s0: params=3,239,936 amp=torch.float16\n"}
+,{"stream_name":"stdout","time":172.326071822,"data":"{\"step\": 2000, \"val_nll\": 1.0336725613904676, \"elapsed\": 137.21494936943054}\n"}
+,{"stream_name":"stdout","time":310.58847039,"data":"{\"step\": 4000, \"val_nll\": 0.8613468468416104, \"elapsed\": 275.4770772457123}\n"}
+,{"stream_name":"stdout","time":448.987689888,"data":"{\"step\": 6000, \"val_nll\": 0.8059853110062156, \"elapsed\": 413.8764879703522}\n"}
+,{"stream_name":"stdout","time":587.277048901,"data":"{\"step\": 8000, \"val_nll\": 0.7729048340488562, \"elapsed\": 552.1658704280853}\n"}
+,{"stream_name":"stdout","time":725.637044138,"data":"{\"step\": 10000, \"val_nll\": 0.7498106861511027, \"elapsed\": 690.5258505344391}\n"}
+,{"stream_name":"stdout","time":864.076124794,"data":"{\"step\": 12000, \"val_nll\": 0.7390636093079197, \"elapsed\": 828.9649748802185}\n"}
+,{"stream_name":"stdout","time":1002.529484013,"data":"{\"step\": 14000, \"val_nll\": 0.724147251983716, \"elapsed\": 967.4182298183441}\n"}
+,{"stream_name":"stdout","time":1140.965472286,"data":"{\"step\": 16000, \"val_nll\": 0.7155236560194594, \"elapsed\": 1105.8543128967285}\n"}
+,{"stream_name":"stdout","time":1279.405107044,"data":"{\"step\": 18000, \"val_nll\": 0.7095444219334673, \"elapsed\": 1244.2938532829285}\n"}
+,{"stream_name":"stdout","time":1417.918641196,"data":"{\"step\": 20000, \"val_nll\": 0.7074228796188424, \"elapsed\": 1382.8075015544891}\n"}
+,{"stream_name":"stdout","time":1420.818288758,"data":"exit 0\n"}
+,{"stream_name":"stdout","time":1420.823850414,"data":"\u003e\u003e scripts/eval_nll.py --run transformer_btc_s0 --runs_dir /kaggle/working/runs --data /kaggle/input/datasets/joytu4/tahc-music-data/dataset --out /kaggle/working/outputs/nll\n"}
+,{"stream_name":"stdout","time":1522.465192663,"data":"{\"all\": 0.5715, \"since_0\": 0.6618, \"since_1\": 0.6349, \"since_2\": 0.595, \"since_3\": 0.5779, \"until_1\": 0.6128, \"until_2\": 0.5769, \"until_3\": 0.5726, \"interior\": 0.5176, \"type_Bar\": 0.3541, \"type_Fam\": 0.5276, \"type_Pos\": 0.3935, \"type_Pitch\": 0.836, \"type_DPitch\": 0.3255, \"type_Dur\": 0.5952, \"type_EOS\": 3.4868}\n"}
+,{"stream_name":"stdout","time":1523.203803971,"data":"exit 0\n"}
+,{"stream_name":"stdout","time":1523.205683216,"data":"\u003e\u003e scripts/train.py --arch transformer --variant btc --seed 1 --steps 20000 --data /kaggle/input/datasets/joytu4/tahc-music-data/dataset --out /kaggle/working/runs --d_model 256 --n_layers 4 --n_heads 4\n"}
+,{"stream_name":"stdout","time":1529.290667035,"data":"transformer_btc_s1: params=3,239,936 amp=torch.float16\n"}
+,{"stream_name":"stdout","time":1669.362278927,"data":"{\"step\": 2000, \"val_nll\": 1.0296222995105755, \"elapsed\": 139.0520725250244}\n"}
+,{"stream_name":"stdout","time":1807.601201982,"data":"{\"step\": 4000, \"val_nll\": 0.8603646684496262, \"elapsed\": 277.2910544872284}\n"}
+,{"stream_name":"stdout","time":1946.003407866,"data":"{\"step\": 6000, \"val_nll\": 0.8041914306422248, \"elapsed\": 415.69308614730835}\n"}
+,{"stream_name":"stdout","time":2084.299270134,"data":"{\"step\": 8000, \"val_nll\": 0.7696229966011254, \"elapsed\": 553.9889736175537}\n"}
+,{"stream_name":"stdout","time":2222.799821414,"data":"{\"step\": 10000, \"val_nll\": 0.7482220739871857, \"elapsed\": 692.4895570278168}\n"}
+,{"stream_name":"stdout","time":2361.264430903,"data":"{\"step\": 12000, \"val_nll\": 0.730635056194983, \"elapsed\": 830.954128742218}\n"}
+,{"stream_name":"stdout","time":2499.712727062,"data":"{\"step\": 14000, \"val_nll\": 0.7247907587338563, \"elapsed\": 969.4025344848633}\n"}
+,{"stream_name":"stdout","time":2638.252105637,"data":"{\"step\": 16000, \"val_nll\": 0.7152353895263261, \"elapsed\": 1107.941772222519}\n"}
+,{"stream_name":"stdout","time":2776.664603082,"data":"{\"step\": 18000, \"val_nll\": 0.7081765592384563, \"elapsed\": 1246.3543031215668}\n"}
+,{"stream_name":"stdout","time":2915.046823864,"data":"{\"step\": 20000, \"val_nll\": 0.7060206528167795, \"elapsed\": 1384.7366847991943}\n"}
+,{"stream_name":"stdout","time":2916.011684266,"data":"exit 0\n"}
+,{"stream_name":"stdout","time":2916.017350164,"data":"\u003e\u003e scripts/eval_nll.py --run transformer_btc_s1 --runs_dir /kaggle/working/runs --data /kaggle/input/datasets/joytu4/tahc-music-data/dataset --out /kaggle/working/outputs/nll\n"}
+,{"stream_name":"stdout","time":3012.116026221,"data":"{\"all\": 0.5674, \"since_0\": 0.6604, \"since_1\": 0.6321, \"since_2\": 0.5926, \"since_3\": 0.5748, \"until_1\": 0.6095, \"until_2\": 0.574, \"until_3\": 0.5683, \"interior\": 0.5114, \"type_Bar\": 0.3187, \"type_Fam\": 0.5296, \"type_Pos\": 0.3931, \"type_Pitch\": 0.8301, \"type_DPitch\": 0.3067, \"type_Dur\": 0.5977, \"type_EOS\": 3.8265}\n"}
+,{"stream_name":"stdout","time":3012.770567889,"data":"exit 0\n"}
+,{"stream_name":"stdout","time":3012.772292604,"data":"\u003e\u003e scripts/train.py --arch transformer --variant btc --seed 2 --steps 20000 --data /kaggle/input/datasets/joytu4/tahc-music-data/dataset --out /kaggle/working/runs --d_model 256 --n_layers 4 --n_heads 4\n"}
+,{"stream_name":"stdout","time":3019.003154851,"data":"transformer_btc_s2: params=3,239,936 amp=torch.float16\n"}
+,{"stream_name":"stdout","time":3159.046106603,"data":"{\"step\": 2000, \"val_nll\": 1.1347775536103188, \"elapsed\": 139.03001594543457}\n"}
+,{"stream_name":"stdout","time":3297.242464636,"data":"{\"step\": 4000, \"val_nll\": 0.867825764865664, \"elapsed\": 277.2264885902405}\n"}
+,{"stream_name":"stdout","time":3435.539122667,"data":"{\"step\": 6000, \"val_nll\": 0.8012067268854972, \"elapsed\": 415.5230510234833}\n"}
+,{"stream_name":"stdout","time":3573.668707889,"data":"{\"step\": 8000, \"val_nll\": 0.7721507622580144, \"elapsed\": 553.6525716781616}\n"}
+,{"stream_name":"stdout","time":3712.021188881,"data":"{\"step\": 10000, \"val_nll\": 0.7495727183012306, \"elapsed\": 692.0050971508026}\n"}
+,{"stream_name":"stdout","time":3850.511307257,"data":"{\"step\": 12000, \"val_nll\": 0.7388862026031267, \"elapsed\": 830.4952528476715}\n"}
+,{"stream_name":"stdout","time":3988.938803473,"data":"{\"step\": 14000, \"val_nll\": 0.7215363955639202, \"elapsed\": 968.922621011734}\n"}
+,{"stream_name":"stdout","time":4127.349359923,"data":"{\"step\": 16000, \"val_nll\": 0.7129154448977991, \"elapsed\": 1107.333152770996}\n"}
+,{"stream_name":"stdout","time":4265.755284995,"data":"{\"step\": 18000, \"val_nll\": 0.7082095049240986, \"elapsed\": 1245.7390367984772}\n"}
+,{"stream_name":"stdout","time":4404.238169607,"data":"{\"step\": 20000, \"val_nll\": 0.7048115658035513, \"elapsed\": 1384.2219786643982}\n"}
+,{"stream_name":"stdout","time":4405.191796049,"data":"exit 0\n"}
+,{"stream_name":"stdout","time":4405.196739781,"data":"\u003e\u003e scripts/eval_nll.py --run transformer_btc_s2 --runs_dir /kaggle/working/runs --data /kaggle/input/datasets/joytu4/tahc-music-data/dataset --out /kaggle/working/outputs/nll\n"}
+,{"stream_name":"stdout","time":4501.334886392,"data":"{\"all\": 0.5667, \"since_0\": 0.6597, \"since_1\": 0.631, \"since_2\": 0.5915, \"since_3\": 0.5739, \"until_1\": 0.6082, \"until_2\": 0.5723, \"until_3\": 0.5677, \"interior\": 0.5111, \"type_Bar\": 0.3298, \"type_Fam\": 0.5308, \"type_Pos\": 0.382, \"type_Pitch\": 0.8361, \"type_DPitch\": 0.3098, \"type_Dur\": 0.5962, \"type_EOS\": 3.6059}\n"}
+,{"stream_name":"stdout","time":4502.021011199,"data":"exit 0\n"}
+,{"stream_name":"stdout","time":4502.022873953,"data":"\u003e\u003e scripts/train.py --arch lstm --variant static --seed 0 --steps 20000 --data /kaggle/input/datasets/joytu4/tahc-music-data/dataset --out /kaggle/working/runs --d_model 256 --lstm_hidden 366 --lstm_layers 3\n"}
+,{"stream_name":"stdout","time":4513.490607055,"data":"lstm_static_s0: params=3,237,536 amp=torch.float16\n"}
+,{"stream_name":"stdout","time":4708.496025631,"data":"{\"step\": 2000, \"val_nll\": 1.6544539676434948, \"elapsed\": 193.9896776676178}\n"}
+,{"stream_name":"stdout","time":4900.504028237,"data":"{\"step\": 4000, \"val_nll\": 1.4178494487928048, \"elapsed\": 385.9976568222046}\n"}
+,{"stream_name":"stdout","time":5093.547715376,"data":"{\"step\": 6000, \"val_nll\": 1.333609714620381, \"elapsed\": 579.0413334369659}\n"}
+,{"stream_name":"stdout","time":5286.816978565,"data":"{\"step\": 8000, \"val_nll\": 1.2817641545010405, \"elapsed\": 772.3106410503387}\n"}
+,{"stream_name":"stdout","time":5479.757139552,"data":"{\"step\": 10000, \"val_nll\": 1.2430865746651236, \"elapsed\": 965.250739812851}\n"}
+,{"stream_name":"stdout","time":5671.552461746,"data":"{\"step\": 12000, \"val_nll\": 1.2166909980446952, \"elapsed\": 1157.0460031032562}\n"}
+,{"stream_name":"stdout","time":5863.423810833,"data":"{\"step\": 14000, \"val_nll\": 1.2009519672854814, \"elapsed\": 1348.9174506664276}\n"}
+,{"stream_name":"stdout","time":6054.333876149,"data":"{\"step\": 16000, \"val_nll\": 1.188054970634245, \"elapsed\": 1539.8274409770966}\n"}
+,{"stream_name":"stdout","time":6245.194503503,"data":"{\"step\": 18000, \"val_nll\": 1.181263417341887, \"elapsed\": 1730.6880369186401}\n"}
+,{"stream_name":"stdout","time":6435.571145287,"data":"{\"step\": 20000, \"val_nll\": 1.1762108009332073, \"elapsed\": 1921.0647146701813}\n"}
+,{"stream_name":"stdout","time":6437.664050714,"data":"exit 0\n"}
+,{"stream_name":"stdout","time":6437.669335731,"data":"\u003e\u003e scripts/eval_nll.py --run lstm_static_s0 --runs_dir /kaggle/working/runs --data /kaggle/input/datasets/joytu4/tahc-music-data/dataset --out /kaggle/working/outputs/nll\n"}
+,{"stream_name":"stdout","time":6586.981749106,"data":"{\"all\": 1.1532, \"since_0\": 1.1784, \"since_1\": 1.1651, \"since_2\": 1.1549, \"since_3\": 1.1544, \"until_1\": 1.1702, \"until_2\": 1.1589, \"until_3\": 1.1597, \"interior\": 1.1373, \"type_Bar\": 0.6141, \"type_Fam\": 1.5854, \"type_Pos\": 0.7876, \"type_Pitch\": 1.6364, \"type_DPitch\": 1.0761, \"type_Dur\": 0.9711, \"type_EOS\": 6.2542}\n"}
+,{"stream_name":"stdout","time":6587.695004334,"data":"exit 0\n"}
+,{"stream_name":"stdout","time":6587.696767503,"data":"\u003e\u003e scripts/train.py --arch lstm --variant static --seed 1 --steps 20000 --data /kaggle/input/datasets/joytu4/tahc-music-data/dataset --out /kaggle/working/runs --d_model 256 --lstm_hidden 366 --lstm_layers 3\n"}
+,{"stream_name":"stdout","time":6594.309322483,"data":"lstm_static_s1: params=3,237,536 amp=torch.float16\n"}
+,{"stream_name":"stdout","time":6788.62467154,"data":"{\"step\": 2000, \"val_nll\": 1.6715772793663581, \"elapsed\": 193.29774594306946}\n"}
+,{"stream_name":"stdout","time":6981.40422355,"data":"{\"step\": 4000, \"val_nll\": 1.4247427110521056, \"elapsed\": 386.07738184928894}\n"}
+,{"stream_name":"stdout","time":7174.69621068,"data":"{\"step\": 6000, \"val_nll\": 1.3334849545105687, \"elapsed\": 579.369457244873}\n"}
+,{"stream_name":"stdout","time":7368.276146884,"data":"{\"step\": 8000, \"val_nll\": 1.2803233591330243, \"elapsed\": 772.9494028091431}\n"}
+,{"stream_name":"stdout","time":7561.681188387,"data":"{\"step\": 10000, \"val_nll\": 1.2417816173985943, \"elapsed\": 966.3543055057526}\n"}
+,{"stream_name":"stdout","time":7754.991994598,"data":"{\"step\": 12000, \"val_nll\": 1.2166900463487844, \"elapsed\": 1159.665132522583}\n"}
+,{"stream_name":"stdout","time":7948.108479981,"data":"{\"step\": 14000, \"val_nll\": 1.2024038799065546, \"elapsed\": 1352.781611919403}\n"}
+,{"stream_name":"stdout","time":8141.766890722,"data":"{\"step\": 16000, \"val_nll\": 1.191484589021648, \"elapsed\": 1546.4400112628937}\n"}
+,{"stream_name":"stdout","time":8335.10838195,"data":"{\"step\": 18000, \"val_nll\": 1.1836878768087624, \"elapsed\": 1739.7815964221954}\n"}
+,{"stream_name":"stdout","time":8527.916558196,"data":"{\"step\": 20000, \"val_nll\": 1.1790955875457718, \"elapsed\": 1932.5897588729858}\n"}
+,{"stream_name":"stdout","time":8528.97386401,"data":"exit 0\n"}
+,{"stream_name":"stdout","time":8528.979487219,"data":"\u003e\u003e scripts/eval_nll.py --run lstm_static_s1 --runs_dir /kaggle/working/runs --data /kaggle/input/datasets/joytu4/tahc-music-data/dataset --out /kaggle/working/outputs/nll\n"}
+,{"stream_name":"stdout","time":8679.37439697,"data":"{\"all\": 1.1589, \"since_0\": 1.1831, \"since_1\": 1.1697, \"since_2\": 1.16, \"since_3\": 1.1604, \"until_1\": 1.176, \"until_2\": 1.1644, \"until_3\": 1.1651, \"interior\": 1.1438, \"type_Bar\": 0.618, \"type_Fam\": 1.7016, \"type_Pos\": 0.778, \"type_Pitch\": 1.6381, \"type_DPitch\": 1.0952, \"type_Dur\": 0.9717, \"type_EOS\": 5.9367}\n"}
+,{"stream_name":"stdout","time":8680.048439219,"data":"exit 0\n"}
+,{"stream_name":"stdout","time":8680.050159334,"data":"\u003e\u003e scripts/train.py --arch lstm --variant static --seed 2 --steps 20000 --data /kaggle/input/datasets/joytu4/tahc-music-data/dataset --out /kaggle/working/runs --d_model 256 --lstm_hidden 366 --lstm_layers 3\n"}
+,{"stream_name":"stdout","time":8686.675686888,"data":"lstm_static_s2: params=3,237,536 amp=torch.float16\n"}
+,{"stream_name":"stdout","time":8881.213305592,"data":"{\"step\": 2000, \"val_nll\": 1.671074837320933, \"elapsed\": 193.51761603355408}\n"}
+,{"stream_name":"stdout","time":9074.099081907,"data":"{\"step\": 4000, \"val_nll\": 1.4228144495003892, \"elapsed\": 386.40321946144104}\n"}
+,{"stream_name":"stdout","time":9267.567132082,"data":"{\"step\": 6000, \"val_nll\": 1.334503642903492, \"elapsed\": 579.8712019920349}\n"}
+,{"stream_name":"stdout","time":9461.182564984,"data":"{\"step\": 8000, \"val_nll\": 1.2806169463283208, \"elapsed\": 773.4868304729462}\n"}
+,{"stream_name":"stdout","time":9654.376267747,"data":"{\"step\": 10000, \"val_nll\": 1.2430950362782711, \"elapsed\": 966.6804053783417}\n"}
+,{"stream_name":"stdout","time":9847.239253336,"data":"{\"step\": 12000, \"val_nll\": 1.2198101735400846, \"elapsed\": 1159.5434017181396}\n"}
+,{"stream_name":"stdout","time":10041.402425661,"data":"{\"step\": 14000, \"val_nll\": 1.2029560315735388, \"elapsed\": 1353.706576347351}\n"}
+,{"stream_name":"stdout","time":10234.022973537,"data":"{\"step\": 16000, \"val_nll\": 1.1911884859569637, \"elapsed\": 1546.3272409439087}\n"}
+,{"stream_name":"stdout","time":10428.25727349,"data":"{\"step\": 18000, \"val_nll\": 1.1825891831411197, \"elapsed\": 1740.5614376068115}\n"}
+,{"stream_name":"stdout","time":10622.180787292,"data":"{\"step\": 20000, \"val_nll\": 1.1779576858911502, \"elapsed\": 1934.4849796295166}\n"}
+,{"stream_name":"stdout","time":10623.135207528,"data":"exit 0\n"}
+,{"stream_name":"stdout","time":10623.140092717,"data":"\u003e\u003e scripts/eval_nll.py --run lstm_static_s2 --runs_dir /kaggle/working/runs --data /kaggle/input/datasets/joytu4/tahc-music-data/dataset --out /kaggle/working/outputs/nll\n"}
+,{"stream_name":"stdout","time":10771.759253699,"data":"{\"all\": 1.1538, \"since_0\": 1.1782, \"since_1\": 1.1651, \"since_2\": 1.1553, \"since_3\": 1.1552, \"until_1\": 1.1704, \"until_2\": 1.1591, \"until_3\": 1.1599, \"interior\": 1.1384, \"type_Bar\": 0.614, \"type_Fam\": 1.7259, \"type_Pos\": 0.7735, \"type_Pitch\": 1.6374, \"type_DPitch\": 1.0765, \"type_Dur\": 0.9648, \"type_EOS\": 5.9101}\n"}
+,{"stream_name":"stdout","time":10772.466138141,"data":"exit 0\n"}
+,{"stream_name":"stdout","time":10772.467860266,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":10774.629224964,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":10774.629253557,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":10774.860659097,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":10774.860682702,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":10775.646702957,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":10776.597609394,"data":"[NbConvertApp] Writing 289887 bytes to __results__.html\n"}
+]

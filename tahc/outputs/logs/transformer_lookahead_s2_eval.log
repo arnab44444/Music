@@ -1,0 +1,29 @@
+transformer_lookahead_s2 real: 256 cases in 392s
+transformer_lookahead_s2 swap: 256 cases in 275s
+transformer_lookahead_s2 contrast: 256 cases in 236s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3104.387  3592.020  3282.043
+grammar_errors         0.000     0.000     0.000
+note_events         1163.254  1343.480  1223.773
+early_eos              0.000     0.000     0.000
+forced_bar             0.000     0.000     0.000
+tokens_in_bar         78.996    76.168    67.836
+eos_suppressed         0.008     0.027     0.098
+den_acc                0.186     0.436     0.377
+den_acc1               0.513     0.827     0.754
+poly_acc1              0.923     0.858     0.761
+poly_acc               0.547     0.428     0.391
+reg_acc1               0.832     0.784     0.665
+reg_acc                0.508     0.401     0.341
+inst_f1                0.991     0.963     0.906
+inst_forbidden         0.007     0.070     0.209
+empty_bar_ratio        0.005     0.002     0.009
+pc_entropy             2.356     2.489     2.584
+scale_consistency      0.980     0.981     0.974
+bar_pc_entropy         1.686     1.743     1.681
+bar_pitch_range       28.542    32.130    32.040
+mean_ioi               1.840     1.987     2.127
+mean_dur               2.799     3.540     3.649
+groove_consistency     0.954     0.941     0.925
