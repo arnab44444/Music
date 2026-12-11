@@ -1,0 +1,13 @@
+transformer_fullplan_s2: params=25,380,864 amp=torch.bfloat16
+{"step": 2000, "val_nll": 0.8629184599673559, "elapsed": 523.7389829158783}
+{"step": 4000, "val_nll": 0.7530428743849199, "elapsed": 1048.516434431076}
+{"step": 6000, "val_nll": 0.715096448008255, "elapsed": 1573.3452644348145}
+{"step": 8000, "val_nll": 0.6858398949611505, "elapsed": 2098.1022119522095}
+{"step": 10000, "val_nll": 0.6629489434047139, "elapsed": 2622.847903728485}
+{"step": 12000, "val_nll": 0.653701622191717, "elapsed": 3147.6103191375732}
+{"step": 14000, "val_nll": 0.639935312123086, "elapsed": 3672.381092309952}
+transformer_fullplan_s2: params=25,380,864 amp=torch.bfloat16
+resumed from step 14000
+{"step": 16000, "val_nll": 0.6320834418440712, "elapsed": 4196.999931335449}
+{"step": 18000, "val_nll": 0.6281777619948805, "elapsed": 4721.300541639328}
+{"step": 20000, "val_nll": 0.6242611972156429, "elapsed": 5245.507111310959}

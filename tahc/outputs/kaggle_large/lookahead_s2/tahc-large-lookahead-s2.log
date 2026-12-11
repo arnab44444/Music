@@ -1,0 +1,56 @@
+[{"stream_name":"stdout","time":6.212551689,"data":"Tue Dec  8 02:03:15 2026       \n"}
+,{"stream_name":"stdout","time":6.212617661,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":6.212625431,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":6.212629528,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":6.212633147,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":6.21263678,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":6.212640334,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":6.212643885,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":6.244484132,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":6.244503887,"data":"| N/A   53C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":6.244509361,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":6.244513118,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":6.244516585,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":6.244520025,"data":"| N/A   53C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":6.244523446,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":6.24452836,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":6.245116354,"data":"\n"}
+,{"stream_name":"stdout","time":6.245123462,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":6.245127862,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":6.24513164,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":6.245135003,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":6.245138398,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":6.246684635,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":6.246696427,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":6.798713474,"data":"data_dir /kaggle/input/tahc-music-data ['bin_centres.json', 'bins.json', 'meta.json', 'tok_lookahead_test.npz', 'tok_lookahead_train.npz', 'tok_lookahead_valid.npz', 'tok_section_test.npz', 'tok_section_train.npz', 'tok_section_valid.npz', 'tok_static_test.npz', 'tok_static_train.npz', 'tok_static_valid.npz']\n"}
+,{"stream_name":"stdout","time":6.798988808,"data":"\u003e\u003e scripts/train.py --arch transformer --variant lookahead --seed 2 --steps 20000 --data /kaggle/input/tahc-music-data --out /kaggle/working/runs --d_model 640 --n_layers 12 --n_heads 10 --batch 8 --accum 2\n"}
+,{"stream_name":"stdout","time":21.234003928,"data":"transformer_lookahead_s2: params=59,284,480 amp=torch.float16\n"}
+,{"stream_name":"stdout","time":1419.03880972,"data":"{\"step\": 2000, \"val_nll\": 0.820415236642643, \"elapsed\": 1392.4237656593323}\n"}
+,{"stream_name":"stdout","time":2817.518725161,"data":"{\"step\": 4000, \"val_nll\": 0.7202641087988308, \"elapsed\": 2790.9037158489227}\n"}
+,{"stream_name":"stdout","time":4217.643488389,"data":"{\"step\": 6000, \"val_nll\": 0.6769407754024328, \"elapsed\": 4191.028429031372}\n"}
+,{"stream_name":"stdout","time":5623.249493254,"data":"{\"step\": 8000, \"val_nll\": 0.6521462025633222, \"elapsed\": 5596.6344957351685}\n"}
+,{"stream_name":"stdout","time":7028.640724702,"data":"{\"step\": 10000, \"val_nll\": 0.6347249860519825, \"elapsed\": 7002.025693178177}\n"}
+,{"stream_name":"stdout","time":8432.799450842,"data":"{\"step\": 12000, \"val_nll\": 0.6204468662380419, \"elapsed\": 8406.184350013733}\n"}
+,{"stream_name":"stdout","time":9840.349702965,"data":"{\"step\": 14000, \"val_nll\": 0.6108652146840757, \"elapsed\": 9813.734699726105}\n"}
+,{"stream_name":"stdout","time":11248.441024668,"data":"{\"step\": 16000, \"val_nll\": 0.6051803115043839, \"elapsed\": 11221.826149463654}\n"}
+,{"stream_name":"stdout","time":12656.656243542,"data":"{\"step\": 18000, \"val_nll\": 0.5990958276440986, \"elapsed\": 12630.041271448135}\n"}
+,{"stream_name":"stdout","time":14060.943444203,"data":"{\"step\": 20000, \"val_nll\": 0.5970039176888504, \"elapsed\": 14034.328428268433}\n"}
+,{"stream_name":"stdout","time":14067.180150915,"data":"exit 0\n"}
+,{"stream_name":"stdout","time":14067.265936362,"data":"\u003e\u003e scripts/eval_nll.py --run transformer_lookahead_s2 --runs_dir /kaggle/working/runs --data /kaggle/input/tahc-music-data --out /kaggle/working/outputs/nll\n"}
+,{"stream_name":"stderr","time":14071.319228616,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":14071.319615648,"data":"  File \"/kaggle/working/code/scripts/eval_nll.py\", line 95, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":14071.31963175,"data":"    main()\n"}
+,{"stream_name":"stderr","time":14071.319636575,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":14071.319647369,"data":"  File \"/kaggle/working/code/scripts/eval_nll.py\", line 39, in main\n"}
+,{"stream_name":"stderr","time":14071.319651023,"data":"    pieces = pickle.load(open(f\"{a.data}/pieces_test.pkl\", \"rb\"))\n"}
+,{"stream_name":"stderr","time":14071.319654171,"data":"                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":14071.319657193,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/input/tahc-music-data/pieces_test.pkl'\n"}
+,{"stream_name":"stdout","time":14071.902718995,"data":"exit 1\n"}
+,{"stream_name":"stdout","time":14071.933039006,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":14074.282602413,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":14074.282633613,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":14074.591009284,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":14074.591037137,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":14075.496490541,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":14076.594138846,"data":"[NbConvertApp] Writing 351699 bytes to __results__.html\n"}
+]

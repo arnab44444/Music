@@ -16,6 +16,14 @@ Conditioning variants (identical vocabulary and parameter count):
                    (controls of the next section and bars until it starts)
 For C1/C2 the header is BOS Tempo + the control block of the bar in which the
 context window starts, so every context window carries the active plan state.
+
+Follow-up variants (added after the main study; see docs/research_design.md):
+    gated    : lookahead block, but the next-section controls are revealed only when the change
+               is at most GATE bars away; otherwise the N block repeats the current controls and
+               BTC is BTC_{GATE+1} (read: "more than GATE bars").
+    fullplan : per-bar block = C block + BTC; the header lists the remaining plan from the
+               section of the window's first bar: FP_K entries (N_Inst N_Den N_Poly N_Reg
+               BTC_len), padded with END entries (FIGARO-like whole-plan visibility).
 """
 from __future__ import annotations
 
@@ -26,7 +34,9 @@ from .plan import BTC_MAX, N_DEN, N_POLY, N_REG
 
 DUR_BINS = np.array([1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16, 20, 24, 28, 32, 40, 48, 56, 64])
 TEMPO_BINS = np.geomspace(40, 240, 24)
-VARIANTS = ("static", "section", "lookahead", "btc")
+VARIANTS = ("static", "section", "lookahead", "btc", "gated", "fullplan")
+GATE = 2   # gated: reveal next-section controls at most GATE bars before the change (fixed a priori)
+FP_K = 8   # fullplan: number of plan entries in the header
 
 
 class Vocab:
@@ -124,9 +134,37 @@ def bar_control_tokens(variant: str, plan: dict, b: int):
         i2, m2 = control_block("N", nx["inst"][b], nx["den"][b], nx["poly"][b], nx["reg"][b])
         ids += i2 + [VOCAB.stoi[f"BTC_{int(plan['btc'][b])}"]]
         msk += m2 + [0]
-    elif variant == "btc":  # ablation: boundary timing only, no next-section controls
+    elif variant in ("btc", "fullplan"):  # btc ablation: boundary timing only, no next controls
         ids += [VOCAB.stoi[f"BTC_{int(plan['btc'][b])}"]]
         msk += [0]
+    elif variant == "gated":
+        if plan["btc"][b] <= GATE:  # change is near: identical to the lookahead block
+            nx = plan["next"]
+            i2, m2 = control_block("N", nx["inst"][b], nx["den"][b], nx["poly"][b], nx["reg"][b])
+            ids += i2 + [VOCAB.stoi[f"BTC_{int(plan['btc'][b])}"]]
+        else:  # change is far: next controls hidden (repeat current), BTC means "> GATE"
+            i2, m2 = control_block("N", cur["inst"][b], cur["den"][b], cur["poly"][b], cur["reg"][b])
+            ids += i2 + [VOCAB.stoi[f"BTC_{GATE + 1}"]]
+        msk += m2 + [0]
+    return ids, msk
+
+
+def plan_header_tokens(secs: np.ndarray, bar: int):
+    """Full-plan header body: FP_K entries for the sections from the one containing `bar` onward.
+    secs: (n_sections, 6) array of start, end, inst, den, poly, reg."""
+    j = int(np.searchsorted(secs[:, 0], bar, side="right")) - 1
+    j = max(j, 0)
+    ids, msk = [], []
+    for k in range(j, j + FP_K):
+        if k < len(secs):
+            s, e, inst, den, poly, reg = (int(v) for v in secs[k])
+            i, m = control_block("N", inst, den, poly, reg)
+            ids += i + [VOCAB.stoi[f"BTC_{min(e - s, BTC_MAX)}"]]
+            msk += m + [0]
+        else:
+            i, m = control_block("N", 0, -1, -1, -1)
+            ids += i + [VOCAB.stoi["BTC_1"]]
+            msk += m + [0]
     return ids, msk
 
 
@@ -134,13 +172,15 @@ def header_tokens(variant: str, tempo_tok: int, glob: dict | None, plan: dict | 
     ids, msk = [VOCAB.BOS, tempo_tok], [0, 0]
     if variant == "static":
         i, m = control_block("G", glob["inst"], glob["den"], glob["poly"], glob["reg"])
+    elif variant == "fullplan":
+        i, m = plan_header_tokens(plan["secs"], bar)
     else:
         i, m = bar_control_tokens(variant, plan, bar)
     return ids + i, msk + m
 
 
 def header_len(variant: str) -> int:
-    return {"static": 6, "section": 6, "lookahead": 11, "btc": 7}[variant]
+    return {"static": 6, "section": 6, "lookahead": 11, "btc": 7, "gated": 11, "fullplan": 2 + 5 * FP_K}[variant]
 
 
 def encode_music(notes: np.ndarray, n_bars: int, variant: str, plan: dict | None):

@@ -168,4 +168,7 @@ def bar_plan(sections_ctrl: list, n_bars: int) -> dict:
             if i + 1 < len(sections_ctrl):
                 nxt[k][s:e] = sections_ctrl[i + 1][k]
         btc[s:e] = np.minimum(e - np.arange(s, e), BTC_MAX)
-    return {"cur": cur, "next": nxt, "btc": btc}
+    # section table (start, end, inst, den, poly, reg), used by the full-plan variant
+    secs = np.array([[sc["start"], sc["end"], sc["inst"], sc["den"], sc["poly"], sc["reg"]]
+                     for sc in sections_ctrl], dtype=np.int64).reshape(-1, 6)
+    return {"cur": cur, "next": nxt, "btc": btc, "secs": secs}

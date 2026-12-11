@@ -3,16 +3,19 @@ from __future__ import annotations
 
 import numpy as np
 
-from .tokenizer import VOCAB, header_len
+from .tokenizer import VOCAB, header_len, plan_header_tokens
 
-CTRL_LEN = {"static": 0, "section": 4, "lookahead": 9, "btc": 5}
+CTRL_LEN = {"static": 0, "section": 4, "lookahead": 9, "btc": 5, "gated": 9, "fullplan": 5}
 
 
 class TokenStore:
     def __init__(self, path, variant):
         z = np.load(path)
         self.variant = variant
-        self.ids = z["ids"].astype(np.int64)
+        # kept in the stored int16 (vocab < 300); windows copy into int64 arrays. Saves ~1.5 GB of
+        # RAM for the training split (this machine has no page file).
+        self.ids = z["ids"]
+        assert self.ids.dtype == np.int16, self.ids.dtype
         self.inst = z["inst"].astype(np.int32)
         self.offsets = z["offsets"]
         self.bar_pos = z["bar_pos"]
@@ -24,6 +27,8 @@ class TokenStore:
         self.H = header_len(variant)
         self.gen = VOCAB.generable
         self.aux = None
+        if variant == "fullplan":  # section tables per piece (scripts/build_variant_tokens.py)
+            self.secs, self.sec_off = z["secs"], z["sec_off"]
 
     def attach_aux(self, path):
         """Per-bar realised-attribute targets (scripts/build_bar_targets.py), aligned by bar_off."""
@@ -53,6 +58,11 @@ class TokenStore:
         inst = [0, 0]
         if self.variant == "static":
             ids += self.sh_ids[i].tolist(); inst += self.sh_inst[i].tolist()
+        elif self.variant == "fullplan":
+            bp = self.bar_pos[self.bar_off[i]:self.bar_off[i + 1]]
+            b = max(int(np.searchsorted(bp, local, side="right")) - 1, 0)
+            hi, hm = plan_header_tokens(self.secs[self.sec_off[i]:self.sec_off[i + 1]], b)
+            ids += hi; inst += hm
         else:
             bp = self.bar_pos[self.bar_off[i]:self.bar_off[i + 1]]
             b = max(int(np.searchsorted(bp, local, side="right")) - 1, 0)

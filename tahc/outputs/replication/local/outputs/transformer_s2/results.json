@@ -1,0 +1,2812 @@
+{
+ "log": [
+  {
+   "params_stage1": 2515662
+  },
+  {
+   "stage": 1,
+   "epoch": 1,
+   "val_ce": 1.4349564615885417,
+   "steps": 9197,
+   "sec": 249.8325550556183
+  },
+  {
+   "stage": 1,
+   "epoch": 2,
+   "val_ce": 1.3946268513997395,
+   "steps": 9197,
+   "sec": 249.47041010856628
+  },
+  {
+   "stage": 1,
+   "epoch": 3,
+   "val_ce": 1.3757976938883463,
+   "steps": 9197,
+   "sec": 249.88498187065125
+  },
+  {
+   "stage": 1,
+   "epoch": 4,
+   "val_ce": 1.3631988728841147,
+   "steps": 9197,
+   "sec": 249.76245760917664
+  },
+  {
+   "stage": 1,
+   "epoch": 5,
+   "val_ce": 1.3543463490804037,
+   "steps": 9197,
+   "sec": 250.00272679328918
+  },
+  {
+   "stage": 1,
+   "epoch": 6,
+   "val_ce": 1.3512166493733724,
+   "steps": 9197,
+   "sec": 249.793123960495
+  },
+  {
+   "stage": 1,
+   "epoch": 7,
+   "val_ce": 1.3449984537760418,
+   "steps": 9197,
+   "sec": 250.0572419166565
+  },
+  {
+   "stage": 1,
+   "epoch": 8,
+   "val_ce": 1.3401913452148437,
+   "steps": 9197,
+   "sec": 249.7042999267578
+  },
+  {
+   "stage": 1,
+   "epoch": 9,
+   "val_ce": 1.337635274251302,
+   "steps": 9197,
+   "sec": 249.78410053253174
+  },
+  {
+   "stage": 1,
+   "epoch": 10,
+   "val_ce": 1.3346225077311198,
+   "steps": 9197,
+   "sec": 249.99071764945984
+  },
+  {
+   "params_stage2": 2521305
+  },
+  {
+   "stage": 2,
+   "epoch": 1,
+   "val_ce": 1.3546087058814795,
+   "steps": 9197,
+   "sec": 251.99659299850464
+  },
+  {
+   "stage": 2,
+   "epoch": 2,
+   "val_ce": 1.3550985336303711,
+   "steps": 9197,
+   "sec": 252.9748568534851
+  },
+  {
+   "stage": 2,
+   "epoch": 3,
+   "val_ce": 1.3545508307379646,
+   "steps": 9197,
+   "sec": 252.22030186653137
+  },
+  {
+   "stage": 2,
+   "epoch": 4,
+   "val_ce": 1.3640530560467694,
+   "steps": 9197,
+   "sec": 252.3380196094513
+  },
+  {
+   "stage": 2,
+   "epoch": 5,
+   "val_ce": 1.3605195380545951,
+   "steps": 9197,
+   "sec": 252.43325018882751
+  }
+ ],
+ "generated": [
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 10.582010582010582,
+   "poly": 97.87798408488064,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 5.605633802816909,
+   "poly": 88.05120910384068,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 8.064516129032265,
+   "poly": 98.7878787878788,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 6.006006006006004,
+   "poly": 100.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 5.2493438320209975,
+   "poly": 9.215017064846416,
+   "dar": 1.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 4.968944099378891,
+   "poly": 97.55301794453507,
+   "dar": 1.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 10.335917312661504,
+   "poly": 99.72602739726028,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 14.925373134328376,
+   "poly": 100.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 12.65822784810127,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 5.108556832694762,
+   "poly": 98.83720930232558,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 14.4404332129964,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 14.545454545454563,
+   "poly": 90.87591240875912,
+   "dar": 1.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 9.049773755656108,
+   "poly": 100.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 10.075566750629717,
+   "poly": 99.24433249370277,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 7.259528130671507,
+   "poly": 25.272727272727273,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 4.056795131845846,
+   "poly": 92.12253829321662,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 2.8571428571428537,
+   "poly": 0.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 23.274853801169588,
+   "poly": 98.125,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 16.80672268907562,
+   "poly": 98.27586206896551,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 10.64171122994651,
+   "poly": 51.724137931034484,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 31.746031746031726,
+   "poly": 96.82539682539682,
+   "dar": 1.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 10.526315789473685,
+   "poly": 2.368421052631579,
+   "dar": 1.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 20.729166666666675,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 41.23711340206186,
+   "poly": 97.91666666666666,
+   "dar": 1.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 20.20202020202024,
+   "poly": 100.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 12.048192771084357,
+   "poly": 95.16616314199395,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 19.704433497536947,
+   "poly": 75.78947368421053,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 2.645502645502637,
+   "poly": 11.34704711347047,
+   "dar": 1.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 24.390243902439018,
+   "poly": 97.5609756097561,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 11.055555555555555,
+   "poly": 37.5,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 3.88671875,
+   "poly": 3.8348082595870205,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 21.73913043478261,
+   "poly": 99.35897435897436,
+   "dar": 0.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 34.48275862068964,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 34.48275862068968,
+   "poly": 54.86725663716814,
+   "dar": 1.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 30.769230769230756,
+   "poly": 94.28571428571428,
+   "dar": 1.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 10.934065934065933,
+   "poly": 86.53295128939828,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 4.05679513184584,
+   "poly": 96.55172413793103,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 3.6682027649769555,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 5.629420084865626,
+   "poly": 98.7215909090909,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 2.319347319347311,
+   "poly": 2.6942355889724308,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 7.339449541284404,
+   "poly": 98.51301115241635,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 4.1286307053941815,
+   "poly": 92.01244813278008,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 2.8673835125447993,
+   "poly": 0.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 4.223864836325235,
+   "poly": 99.57761351636748,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 83.33333333333336,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 7.005253940455334,
+   "poly": 91.24343257443083,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 38.83495145631069,
+   "poly": 92.92929292929293,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 8.733624454148469,
+   "poly": 90.82568807339449,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 6.655518394648835,
+   "poly": 96.94323144104804,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 4.357298474945541,
+   "poly": 98.14612868047983,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 5.190039318479684,
+   "poly": 79.9709724238026,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 8.3089770354906,
+   "poly": 60.55555555555555,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 11.055555555555545,
+   "poly": 96.94444444444444,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 5.108556832694758,
+   "poly": 98.85057471264368,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 5.405405405405405,
+   "poly": 95.64606741573034,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 8.281573498964807,
+   "poly": 96.88796680497926,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 30.76923076923077,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 49.382716049382715,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 16.597510373443974,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 19.60591133004927,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 2.84488920657613,
+   "poly": 16.33986928104575,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 2.2732769044740033,
+   "poly": 92.25806451612904,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 1.7730496453900766,
+   "poly": 19.955654101995567,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 8.988764044943826,
+   "poly": 95.71428571428572,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 8.073022312373238,
+   "poly": 44.06779661016949,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 20.83333333333337,
+   "poly": 98.95287958115183,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 11.142061281337064,
+   "poly": 90.37900874635568,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 3.7689393939393927,
+   "poly": 96.65071770334929,
+   "dar": 0.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 22.234636871508382,
+   "poly": 86.51685393258427,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 38.461538461538446,
+   "poly": 98.07692307692307,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 23.809523809523803,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 20.10050251256281,
+   "poly": 86.80203045685279,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 8.06451612903226,
+   "poly": 95.95959595959596,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 14.492753623188404,
+   "poly": 97.10144927536231,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 5.110246433203632,
+   "poly": 94.03453689167975,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 2.7781818181818188,
+   "poly": 98.42342342342343,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 10.231362467866328,
+   "poly": 39.66244725738397,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 29.19708029197079,
+   "poly": 95.62043795620438,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 15.503875968992247,
+   "poly": 57.738095238095234,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 7.24637681159421,
+   "poly": 98.54809437386571,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 13.840830449826994,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 56.85714285714287,
+   "poly": 40.98360655737705,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 27.972027972027977,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 35.39823008849565,
+   "poly": 98.21428571428571,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 3.201930812550293,
+   "poly": 13.26530612244898,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 12.539184952978074,
+   "poly": 100.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 18.51851851851852,
+   "poly": 60.30150753768844,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 6.589785831960451,
+   "poly": 98.18481848184818,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 10.256410256410257,
+   "poly": 97.14285714285714,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 4.721233689205219,
+   "poly": 87.06030150753769,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 38.26923076923076,
+   "poly": 100.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 9.999999999999993,
+   "poly": 0.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 42.10526315789474,
+   "poly": 95.78947368421052,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 9.925187032418958,
+   "poly": 26.848249027237355,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 25.97402597402597,
+   "poly": 89.93288590604027,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 37.904761904761884,
+   "poly": 89.77272727272727,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 6.2893081761006195,
+   "poly": 96.85534591194968,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 9.999999999999993,
+   "poly": 0.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 11.117318435754193,
+   "poly": 60.526315789473685,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 3.83429672447013,
+   "poly": 29.8932384341637,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 11.527377521613841,
+   "poly": 95.06172839506173,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 9.779951100244503,
+   "poly": 95.33169533169533,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 16.52892561983472,
+   "poly": 83.69098712446352,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 20.61855670103093,
+   "poly": 86.70212765957447,
+   "dar": 0.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 33.05785123966944,
+   "poly": 72.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 92.55813953488371,
+   "poly": 95.34883720930233,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 33.61344537815125,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "JAZZ",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 24.999999999999993,
+   "poly": 82.58064516129032,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 4.308035714285715,
+   "poly": 100.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 6.2974683544303955,
+   "poly": 34.86529318541997,
+   "dar": 0.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 3.782735208535405,
+   "poly": 83.44923504867872,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 2.989536621823616,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 12.634920634920647,
+   "poly": 92.85714285714286,
+   "dar": 0.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 7.407407407407407,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 29.05109489051096,
+   "poly": 100.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 11.117318435754186,
+   "poly": 90.5982905982906,
+   "dar": 0.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 10.127226463104325,
+   "poly": 99.74554707379136,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 19.90049751243781,
+   "poly": 97.48743718592965,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 20.942408376963325,
+   "poly": 92.43243243243244,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 10.10101010101012,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 12.5,
+   "poly": 98.4375,
+   "dar": 0.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 4.527421236872813,
+   "poly": 100.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 4.0,
+   "poly": 100.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 5.555555555555582,
+   "poly": 3.9603960396039604,
+   "dar": 0.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 6.0060060060059985,
+   "poly": 72.19662058371735,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 11.880597014925376,
+   "poly": 98.11320754716981,
+   "dar": 0.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 15.625000000000002,
+   "poly": 97.5609756097561,
+   "dar": 0.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 5.805515239477503,
+   "poly": 89.067055393586,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 21.73913043478261,
+   "poly": 98.74213836477988,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 75.47169811320757,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 58.82352941176469,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 34.782608695652165,
+   "poly": 69.6969696969697,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 1.0683760683760708,
+   "poly": 1.2296177492649023,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 2.520478890989286,
+   "poly": 6.280193236714976,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 12.820512820512807,
+   "poly": 98.07692307692307,
+   "dar": 0.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 3.256955810147291,
+   "poly": 69.31166347992351,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 6.299212598425197,
+   "poly": 99.21259842519686,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 7.920792079207921,
+   "poly": 98.01980198019803,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 9.431279620853084,
+   "poly": 100.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 16.32653061224491,
+   "poly": 97.54098360655738,
+   "dar": 0.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 66.66666666666669,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 57.97101449275364,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 26.49006622516555,
+   "poly": 88.48920863309353,
+   "dar": 1.0
+  },
+  {
+   "genre": "ROCK",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 22.09944751381215,
+   "poly": 90.75630252100841,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 1.9236346060898986,
+   "poly": 1.0186757215619695,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 8.948545861297541,
+   "poly": 100.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 2.9098966026587916,
+   "poly": 89.42148760330578,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "SLOW",
+   "density": "LOW",
+   "nps": 2.45527452190006,
+   "poly": 0.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 55.55555555555557,
+   "poly": 100.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 7.518796992481193,
+   "poly": 96.42857142857143,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 6.908462867012079,
+   "poly": 97.92746113989638,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "SLOW",
+   "density": "MID",
+   "nps": 5.000000000000009,
+   "poly": 94.99374217772215,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 24.691358024691365,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 6.337579617834395,
+   "poly": 96.81020733652312,
+   "dar": 0.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 16.66666666666667,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "SLOW",
+   "density": "HIGH",
+   "nps": 30.381679389312982,
+   "poly": 68.85245901639344,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 9.875930521091782,
+   "poly": 30.76923076923077,
+   "dar": 0.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 4.338394793926237,
+   "poly": 76.2073027090695,
+   "dar": 0.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 20.61855670103093,
+   "poly": 98.68421052631578,
+   "dar": 0.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "MID",
+   "density": "LOW",
+   "nps": 3.0312261995430347,
+   "poly": 96.03658536585365,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 3.5273368606701885,
+   "poly": 96.27749576988155,
+   "dar": 0.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 9.999999999999993,
+   "poly": 0.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 6.269592476489025,
+   "poly": 81.88679245283019,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "MID",
+   "density": "MID",
+   "nps": 5.08259212198221,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 83.33333333333334,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 25.806451612903203,
+   "poly": 96.22641509433963,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 30.151515151515138,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "MID",
+   "density": "HIGH",
+   "nps": 27.586206896551715,
+   "poly": 98.62068965517241,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 3.62637362637363,
+   "poly": 62.23929747530187,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 3.333333333333345,
+   "poly": 0.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 3.333333333333345,
+   "poly": 0.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "FAST",
+   "density": "LOW",
+   "nps": 4.4395116537181,
+   "poly": 98.71244635193133,
+   "dar": 0.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 5.641748942172075,
+   "poly": 80.61674008810573,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 9.999999999999993,
+   "poly": 0.0,
+   "dar": 0.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 7.604562737642594,
+   "poly": 98.47328244274809,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "FAST",
+   "density": "MID",
+   "nps": 9.52380952380952,
+   "poly": 96.66666666666667,
+   "dar": 0.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 190.47619047619048,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 2.429792429792432,
+   "poly": 9.432799013563502,
+   "dar": 0.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 20.202020202020236,
+   "poly": 100.0,
+   "dar": 1.0
+  },
+  {
+   "genre": "POP",
+   "tempo": "FAST",
+   "density": "HIGH",
+   "nps": 45.45454545454545,
+   "poly": 100.0,
+   "dar": 1.0
+  }
+ ],
+ "human": [
+  {
+   "genre": "ELECTRONIC",
+   "nps": 8.113590263691687,
+   "poly": 100.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 16.06425702811245,
+   "poly": 97.98387096774194
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 10.257731958762903,
+   "poly": 74.93540051679587
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 7.751937984496124,
+   "poly": 96.70542635658916
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 26.666666666666654,
+   "poly": 93.33333333333333
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 14.962406015037594,
+   "poly": 95.86466165413535
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 32.786885245901644,
+   "poly": 97.45762711864407
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 22.48587570621469,
+   "poly": 93.75
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 8.468085106382988,
+   "poly": 90.13157894736842
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 7.343173431734313,
+   "poly": 94.6096654275093
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 16.04838709677419,
+   "poly": 91.42857142857143
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 10.869565217391298,
+   "poly": 92.6027397260274
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 8.94854586129754,
+   "poly": 93.4090909090909
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 27.777777777777782,
+   "poly": 91.6083916083916
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 38.834951456310684,
+   "poly": 98.0392156862745
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 25.844155844155875,
+   "poly": 83.00653594771242
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 25.31645569620255,
+   "poly": 83.66013071895425
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 33.166666666666664,
+   "poly": 96.63865546218487
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 10.666666666666664,
+   "poly": 98.66666666666667
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 3.784295175023652,
+   "poly": 69.80749746707193
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 11.627906976744196,
+   "poly": 98.25072886297376
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 10.335917312661492,
+   "poly": 85.27131782945736
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 12.23241590214069,
+   "poly": 93.82716049382715
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 11.43678160919542,
+   "poly": 66.28242074927954
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 15.151515151515156,
+   "poly": 99.61977186311786
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 12.53918495297807,
+   "poly": 99.68553459119497
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 11.26760563380282,
+   "poly": 99.14772727272727
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 17.857142857142883,
+   "poly": 99.54954954954955
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 17.155172413793107,
+   "poly": 81.05726872246696
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 7.633587786259543,
+   "poly": 98.26589595375722
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 27.777777777777775,
+   "poly": 83.80281690140845
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 16.93617021276598,
+   "poly": 94.44444444444444
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 23.255813953488374,
+   "poly": 97.26027397260275
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 11.20448179271708,
+   "poly": 93.50282485875707
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 8.547008547008542,
+   "poly": 98.50427350427351
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 7.3260073260073275,
+   "poly": 96.5137614678899
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 6.2794348508634155,
+   "poly": 96.07535321821035
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 21.98895027624309,
+   "poly": 87.42857142857143
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 8.421052631578949,
+   "poly": 90.48780487804878
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 32.09677419354839,
+   "poly": 95.1219512195122
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 37.54716981132074,
+   "poly": 100.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 9.411764705882353,
+   "poly": 95.24940617577197
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 10.666666666666668,
+   "poly": 100.0
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 8.78587196467991,
+   "poly": 99.77924944812362
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 14.814814814814813,
+   "poly": 98.51301115241635
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 8.403361344537824,
+   "poly": 99.36842105263159
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 28.169014084507044,
+   "poly": 86.42857142857143
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 10.557029177718823,
+   "poly": 93.02949061662198
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 16.260162601626014,
+   "poly": 95.47325102880659
+  },
+  {
+   "genre": "ELECTRONIC",
+   "nps": 13.135313531353125,
+   "poly": 99.66996699669967
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 10.337662337662328,
+   "poly": 94.02597402597402
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 13.605442176870756,
+   "poly": 86.68941979522185
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 6.0060060060059985,
+   "poly": 90.51987767584097
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 8.77192982456141,
+   "poly": 94.5054945054945
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 14.65201465201464,
+   "poly": 100.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 9.590361445783131,
+   "poly": 92.96116504854369
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 9.999999999999996,
+   "poly": 98.74055415617129
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 10.501319261213721,
+   "poly": 99.73544973544973
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 19.607843137254907,
+   "poly": 97.04433497536947
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 18.173515981735164,
+   "poly": 98.62385321100918
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 12.634920634920631,
+   "poly": 80.99173553719008
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 8.378947368421048,
+   "poly": 92.69911504424779
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 6.451612903225815,
+   "poly": 98.22294022617125
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 6.503267973856205,
+   "poly": 99.83416252072969
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 12.922077922077943,
+   "poly": 96.41693811074919
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 47.951807228915676,
+   "poly": 93.24324324324324
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 16.514522821576776,
+   "poly": 99.58333333333333
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 5.669515669515672,
+   "poly": 96.54178674351584
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 9.900990099009883,
+   "poly": 39.57055214723926
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 18.685446009389675,
+   "poly": 97.60765550239235
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 9.29906542056074,
+   "poly": 95.41062801932367
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 10.025062656641605,
+   "poly": 99.2462311557789
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 16.460905349794235,
+   "poly": 99.15254237288136
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 6.199376947040489,
+   "poly": 96.57320872274143
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 11.940298507462696,
+   "poly": 96.69669669669669
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 13.029315960912049,
+   "poly": 98.37133550488599
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 9.754901960784313,
+   "poly": 100.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 13.559322033898294,
+   "poly": 96.86411149825784
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 15.151515151515149,
+   "poly": 98.10606060606061
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 6.240249609984411,
+   "poly": 68.42105263157895
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 32.25806451612903,
+   "poly": 95.96774193548387
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 3.7071362372567127,
+   "poly": 88.08630393996248
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 8.658008658008654,
+   "poly": 92.62472885032538
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 12.698412698412696,
+   "poly": 100.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 4.683840749414522,
+   "poly": 95.65727699530517
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 15.094339622641513,
+   "poly": 100.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 5.263157894736845,
+   "poly": 95.25691699604744
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 4.4004400440044,
+   "poly": 84.04840484048405
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 13.745704467353958,
+   "poly": 74.822695035461
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 7.782101167315187,
+   "poly": 96.49122807017544
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 28.226950354609933,
+   "poly": 91.93548387096774
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 7.326007326007322,
+   "poly": 99.45054945054946
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 9.660194174757278,
+   "poly": 88.75
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 13.37792642140468,
+   "poly": 97.9933110367893
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 10.781671159029655,
+   "poly": 100.0
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 21.164021164021168,
+   "poly": 92.85714285714286
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 8.016032064128252,
+   "poly": 97.99599198396794
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 7.975951903807616,
+   "poly": 88.96797153024912
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 5.434782608695645,
+   "poly": 95.17241379310344
+  },
+  {
+   "genre": "CLASSICAL",
+   "nps": 8.728070175438598,
+   "poly": 94.69026548672566
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 38.83495145631067,
+   "poly": 91.17647058823529
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 35.39823008849556,
+   "poly": 100.0
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 14.035087719298245,
+   "poly": 90.52631578947368
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 20.101010101010104,
+   "poly": 84.472049689441
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 19.605911330049263,
+   "poly": 85.31073446327684
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 19.89999999999999,
+   "poly": 98.5
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 18.425925925925927,
+   "poly": 92.01877934272301
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 24.691358024691347,
+   "poly": 90.54054054054053
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 15.625000000000002,
+   "poly": 95.68627450980392
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 9.950248756218903,
+   "poly": 93.65482233502537
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 13.937282229965154,
+   "poly": 99.65156794425087
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 11.799410029498528,
+   "poly": 93.17507418397626
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 10.20408163265306,
+   "poly": 95.83333333333334
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 14.740740740740732,
+   "poly": 84.33734939759037
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 26.18421052631579,
+   "poly": 92.37288135593221
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 12.476489028213177,
+   "poly": 97.6271186440678
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 32.52032520325203,
+   "poly": 95.9349593495935
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 5.347593582887694,
+   "poly": 92.64705882352942
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 20.30456852791878,
+   "poly": 92.89340101522842
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 12.195121951219505,
+   "poly": 97.55351681957187
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 12.69841269841269,
+   "poly": 88.59060402684564
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 35.39823008849557,
+   "poly": 94.69026548672566
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 35.398230088495566,
+   "poly": 100.0
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 19.801980198019802,
+   "poly": 99.00497512437812
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 13.937282229965158,
+   "poly": 97.90940766550523
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 8.963963963963964,
+   "poly": 88.71331828442437
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 11.83431952662724,
+   "poly": 83.84146341463415
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 7.944111776447112,
+   "poly": 72.6457399103139
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 25.974025974025963,
+   "poly": 100.0
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 25.316455696202535,
+   "poly": 96.81528662420382
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 23.255813953488374,
+   "poly": 97.07602339181285
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 23.411764705882348,
+   "poly": 95.80838323353294
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 13.266666666666664,
+   "poly": 93.40277777777779
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 14.134275618374556,
+   "poly": 98.58156028368793
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 6.327503974562806,
+   "poly": 99.36204146730464
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 21.283422459893046,
+   "poly": 95.13513513513514
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 6.666666666666669,
+   "poly": 91.28978224455612
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 6.042296072507549,
+   "poly": 82.4367088607595
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 46.511627906976756,
+   "poly": 98.82352941176471
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 25.157232704402514,
+   "poly": 94.33962264150944
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 16.113360323886642,
+   "poly": 95.51020408163265
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 10.178117048346051,
+   "poly": 98.9821882951654
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 19.704433497536954,
+   "poly": 98.98477157360406
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 13.537414965986398,
+   "poly": 98.28767123287672
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 16.806722689075613,
+   "poly": 99.08256880733946
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 5.925925925925926,
+   "poly": 89.33933933933935
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 22.598870056497177,
+   "poly": 90.9090909090909
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 14.52554744525548,
+   "poly": 96.92307692307692
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 23.83233532934131,
+   "poly": 79.04191616766467
+  },
+  {
+   "genre": "JAZZ",
+   "nps": 4.210526315789478,
+   "poly": 66.66666666666666
+  },
+  {
+   "genre": "ROCK",
+   "nps": 12.675159235668788,
+   "poly": 77.01149425287356
+  },
+  {
+   "genre": "ROCK",
+   "nps": 16.19433198380565,
+   "poly": 94.22222222222221
+  },
+  {
+   "genre": "ROCK",
+   "nps": 27.210884353741513,
+   "poly": 95.34883720930233
+  },
+  {
+   "genre": "ROCK",
+   "nps": 25.157232704402535,
+   "poly": 85.13513513513513
+  },
+  {
+   "genre": "ROCK",
+   "nps": 24.24242424242425,
+   "poly": 74.82014388489209
+  },
+  {
+   "genre": "ROCK",
+   "nps": 19.704433497536943,
+   "poly": 99.01477832512316
+  },
+  {
+   "genre": "ROCK",
+   "nps": 10.610079575596814,
+   "poly": 96.02122015915118
+  },
+  {
+   "genre": "ROCK",
+   "nps": 3.7582625118035815,
+   "poly": 57.03918722786647
+  },
+  {
+   "genre": "ROCK",
+   "nps": 25.350318471337584,
+   "poly": 100.0
+  },
+  {
+   "genre": "ROCK",
+   "nps": 9.852216748768475,
+   "poly": 99.25925925925925
+  },
+  {
+   "genre": "ROCK",
+   "nps": 35.08771929824561,
+   "poly": 100.0
+  },
+  {
+   "genre": "ROCK",
+   "nps": 15.625000000000004,
+   "poly": 98.4126984126984
+  },
+  {
+   "genre": "ROCK",
+   "nps": 21.276595744680854,
+   "poly": 89.83957219251337
+  },
+  {
+   "genre": "ROCK",
+   "nps": 19.80099502487563,
+   "poly": 99.5
+  },
+  {
+   "genre": "ROCK",
+   "nps": 18.090909090909086,
+   "poly": 90.32258064516128
+  },
+  {
+   "genre": "ROCK",
+   "nps": 33.33333333333332,
+   "poly": 80.0
+  },
+  {
+   "genre": "ROCK",
+   "nps": 18.341013824884794,
+   "poly": 99.53488372093024
+  },
+  {
+   "genre": "ROCK",
+   "nps": 12.024169184290038,
+   "poly": 88.81789137380191
+  },
+  {
+   "genre": "ROCK",
+   "nps": 38.83495145631069,
+   "poly": 91.30434782608695
+  },
+  {
+   "genre": "ROCK",
+   "nps": 13.676975945017173,
+   "poly": 98.28178694158075
+  },
+  {
+   "genre": "ROCK",
+   "nps": 9.34579439252337,
+   "poly": 93.86792452830188
+  },
+  {
+   "genre": "ROCK",
+   "nps": 13.0921052631579,
+   "poly": 92.07920792079209
+  },
+  {
+   "genre": "ROCK",
+   "nps": 24.390243902439025,
+   "poly": 100.0
+  },
+  {
+   "genre": "ROCK",
+   "nps": 10.928961748633872,
+   "poly": 88.28571428571429
+  },
+  {
+   "genre": "ROCK",
+   "nps": 64.51612903225812,
+   "poly": 95.08196721311475
+  },
+  {
+   "genre": "ROCK",
+   "nps": 52.36842105263158,
+   "poly": 98.63013698630137
+  },
+  {
+   "genre": "ROCK",
+   "nps": 4.166666666666666,
+   "poly": 98.01876955161627
+  },
+  {
+   "genre": "ROCK",
+   "nps": 28.77697841726618,
+   "poly": 94.11764705882352
+  },
+  {
+   "genre": "ROCK",
+   "nps": 15.54687500000001,
+   "poly": 82.97872340425532
+  },
+  {
+   "genre": "ROCK",
+   "nps": 5.464480874316943,
+   "poly": 96.84065934065934
+  },
+  {
+   "genre": "ROCK",
+   "nps": 6.277602523659297,
+   "poly": 89.64912280701755
+  },
+  {
+   "genre": "ROCK",
+   "nps": 13.422818791946304,
+   "poly": 100.0
+  },
+  {
+   "genre": "ROCK",
+   "nps": 21.276595744680854,
+   "poly": 99.46236559139786
+  },
+  {
+   "genre": "ROCK",
+   "nps": 14.01408450704225,
+   "poly": 80.54474708171206
+  },
+  {
+   "genre": "ROCK",
+   "nps": 30.381679389312975,
+   "poly": 91.93548387096774
+  },
+  {
+   "genre": "ROCK",
+   "nps": 16.326530612244913,
+   "poly": 51.813471502590666
+  },
+  {
+   "genre": "ROCK",
+   "nps": 11.299435028248586,
+   "poly": 91.05058365758755
+  },
+  {
+   "genre": "ROCK",
+   "nps": 8.824833702882488,
+   "poly": 98.44444444444444
+  },
+  {
+   "genre": "ROCK",
+   "nps": 8.805309734513273,
+   "poly": 92.51497005988024
+  },
+  {
+   "genre": "ROCK",
+   "nps": 14.440433212996389,
+   "poly": 90.11857707509881
+  },
+  {
+   "genre": "ROCK",
+   "nps": 13.840830449827022,
+   "poly": 57.986111111111114
+  },
+  {
+   "genre": "ROCK",
+   "nps": 16.722689075630242,
+   "poly": 99.15966386554622
+  },
+  {
+   "genre": "ROCK",
+   "nps": 11.834319526627228,
+   "poly": 97.03264094955489
+  },
+  {
+   "genre": "ROCK",
+   "nps": 8.343815513626835,
+   "poly": 72.26277372262774
+  },
+  {
+   "genre": "ROCK",
+   "nps": 45.97701149425287,
+   "poly": 86.8421052631579
+  },
+  {
+   "genre": "ROCK",
+   "nps": 5.04435994930291,
+   "poly": 74.88514548238896
+  },
+  {
+   "genre": "ROCK",
+   "nps": 9.00452488687782,
+   "poly": 81.86274509803921
+  },
+  {
+   "genre": "ROCK",
+   "nps": 20.83333333333333,
+   "poly": 99.47916666666666
+  },
+  {
+   "genre": "ROCK",
+   "nps": 11.3314447592068,
+   "poly": 98.57954545454545
+  },
+  {
+   "genre": "ROCK",
+   "nps": 10.64171122994651,
+   "poly": 91.35135135135135
+  },
+  {
+   "genre": "POP",
+   "nps": 22.61363636363635,
+   "poly": 97.14285714285714
+  },
+  {
+   "genre": "POP",
+   "nps": 11.173184357541885,
+   "poly": 88.26815642458101
+  },
+  {
+   "genre": "POP",
+   "nps": 13.60544217687075,
+   "poly": 66.66666666666666
+  },
+  {
+   "genre": "POP",
+   "nps": 6.1538461538461675,
+   "poly": 94.29892141756548
+  },
+  {
+   "genre": "POP",
+   "nps": 6.125574272588059,
+   "poly": 90.79563182527302
+  },
+  {
+   "genre": "POP",
+   "nps": 4.937965260545906,
+   "poly": 97.26708074534162
+  },
+  {
+   "genre": "POP",
+   "nps": 10.101522842639596,
+   "poly": 85.71428571428571
+  },
+  {
+   "genre": "POP",
+   "nps": 5.908419497784344,
+   "poly": 89.96415770609319
+  },
+  {
+   "genre": "POP",
+   "nps": 8.403361344537812,
+   "poly": 100.0
+  },
+  {
+   "genre": "POP",
+   "nps": 6.0606060606060685,
+   "poly": 85.71428571428571
+  },
+  {
+   "genre": "POP",
+   "nps": 28.428571428571416,
+   "poly": 98.57142857142858
+  },
+  {
+   "genre": "POP",
+   "nps": 14.3884892086331,
+   "poly": 74.61538461538461
+  },
+  {
+   "genre": "POP",
+   "nps": 6.578947368421044,
+   "poly": 67.66256590509666
+  },
+  {
+   "genre": "POP",
+   "nps": 25.84415584415583,
+   "poly": 93.5064935064935
+  },
+  {
+   "genre": "POP",
+   "nps": 15.366795366795367,
+   "poly": 74.3801652892562
+  },
+  {
+   "genre": "POP",
+   "nps": 11.83431952662722,
+   "poly": 79.45205479452055
+  },
+  {
+   "genre": "POP",
+   "nps": 7.843137254901977,
+   "poly": 95.67779960707269
+  },
+  {
+   "genre": "POP",
+   "nps": 5.6497175141242915,
+   "poly": 81.81818181818183
+  },
+  {
+   "genre": "POP",
+   "nps": 6.815068493150702,
+   "poly": 44.4253859348199
+  },
+  {
+   "genre": "POP",
+   "nps": 18.604651162790695,
+   "poly": 77.40384615384616
+  },
+  {
+   "genre": "POP",
+   "nps": 49.99999999999998,
+   "poly": 92.1875
+  },
+  {
+   "genre": "POP",
+   "nps": 6.419354838709674,
+   "poly": 97.90322580645162
+  },
+  {
+   "genre": "POP",
+   "nps": 12.12121212121212,
+   "poly": 98.15950920245399
+  },
+  {
+   "genre": "POP",
+   "nps": 7.107142857142851,
+   "poly": 98.56373429084381
+  },
+  {
+   "genre": "POP",
+   "nps": 18.099547511312227,
+   "poly": 100.0
+  },
+  {
+   "genre": "POP",
+   "nps": 6.849315068493158,
+   "poly": 97.08404802744425
+  },
+  {
+   "genre": "POP",
+   "nps": 8.080808080808081,
+   "poly": 94.94949494949495
+  },
+  {
+   "genre": "POP",
+   "nps": 10.526315789473674,
+   "poly": 97.36842105263158
+  },
+  {
+   "genre": "POP",
+   "nps": 13.605442176870767,
+   "poly": 98.63481228668942
+  },
+  {
+   "genre": "POP",
+   "nps": 8.583690987124452,
+   "poly": 100.0
+  },
+  {
+   "genre": "POP",
+   "nps": 9.544364508393285,
+   "poly": 87.01923076923077
+  },
+  {
+   "genre": "POP",
+   "nps": 16.93617021276595,
+   "poly": 99.14529914529915
+  },
+  {
+   "genre": "POP",
+   "nps": 6.589785831960461,
+   "poly": 98.68204283360791
+  },
+  {
+   "genre": "POP",
+   "nps": 15.426356589147295,
+   "poly": 96.40287769784173
+  },
+  {
+   "genre": "POP",
+   "nps": 20.203045685279186,
+   "poly": 90.0523560209424
+  },
+  {
+   "genre": "POP",
+   "nps": 8.7858719646799,
+   "poly": 91.57427937915743
+  },
+  {
+   "genre": "POP",
+   "nps": 7.276051188299824,
+   "poly": 97.21189591078067
+  },
+  {
+   "genre": "POP",
+   "nps": 31.840000000000003,
+   "poly": 99.17355371900827
+  },
+  {
+   "genre": "POP",
+   "nps": 10.840108401084008,
+   "poly": 88.10198300283287
+  },
+  {
+   "genre": "POP",
+   "nps": 7.495291902071563,
+   "poly": 96.37681159420289
+  },
+  {
+   "genre": "POP",
+   "nps": 41.23711340206186,
+   "poly": 100.0
+  },
+  {
+   "genre": "POP",
+   "nps": 13.071895424836606,
+   "poly": 49.78165938864629
+  },
+  {
+   "genre": "POP",
+   "nps": 8.714596949891064,
+   "poly": 60.381861575178995
+  },
+  {
+   "genre": "POP",
+   "nps": 8.240165631469974,
+   "poly": 77.03349282296651
+  },
+  {
+   "genre": "POP",
+   "nps": 11.880597014925371,
+   "poly": 96.41791044776119
+  },
+  {
+   "genre": "POP",
+   "nps": 44.9438202247191,
+   "poly": 98.59154929577466
+  },
+  {
+   "genre": "POP",
+   "nps": 23.8095238095238,
+   "poly": 80.74534161490683
+  },
+  {
+   "genre": "POP",
+   "nps": 11.049723756906074,
+   "poly": 96.95290858725761
+  },
+  {
+   "genre": "POP",
+   "nps": 8.146639511201641,
+   "poly": 100.0
+  },
+  {
+   "genre": "POP",
+   "nps": 6.0763358778626,
+   "poly": 93.88379204892966
+  }
+ ],
+ "arch": "transformer",
+ "seed": 2,
+ "device": "NVIDIA GeForce RTX 3060"
+}

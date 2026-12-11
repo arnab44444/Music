@@ -60,7 +60,7 @@ class AuxHeads(torch.nn.Module):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--variant", required=True, choices=["static", "section", "lookahead", "btc"])
+    ap.add_argument("--variant", required=True, choices=["static", "section", "lookahead", "btc", "gated", "fullplan"])
     ap.add_argument("--arch", default="transformer", choices=["transformer", "lstm"])
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--data", default="E:/music/data/dataset")
@@ -83,9 +83,13 @@ def main():
                     help="gradient accumulation micro-batches (effective batch = batch * accum)")
     ap.add_argument("--aux_weight", type=float, default=0.0,
                     help="weight of the auxiliary per-bar transition loss (0 = off; fixed a priori, not tuned)")
+    ap.add_argument("--cond_drop", type=float, default=0.0,
+                    help="probability of replacing all plan control tokens of a training window by PAD "
+                         "(classifier-free guidance training; 0 = off; fixed a priori)")
     a = ap.parse_args()
 
-    name = f"{a.arch}_{a.variant}{'aux' if a.aux_weight > 0 else ''}_s{a.seed}"
+    name = (f"{a.arch}_{a.variant}{'aux' if a.aux_weight > 0 else ''}{'cfg' if a.cond_drop > 0 else ''}"
+            f"_s{a.seed}")
     out = Path(a.out) / name
     out.mkdir(parents=True, exist_ok=True)
     torch.manual_seed(a.seed); np.random.seed(a.seed); random.seed(a.seed)
@@ -169,6 +173,9 @@ def main():
         for _micro in range(a.accum):
             batch = [torch.from_numpy(t).to(dev, non_blocking=True) for t in tr.sample_batch(rng, a.batch, a.ctx, use_aux)]
             x, ins, y, m = batch[:4]
+            if a.cond_drop > 0:  # drop the whole plan of some windows (controls are never targets)
+                drop = torch.from_numpy(rng.random(x.shape[0]) < a.cond_drop).to(dev)[:, None] & (x >= VOCAB.music_end)
+                x = x.masked_fill(drop, VOCAB.PAD); ins = ins.masked_fill(drop, 0)
             with torch.autocast("cuda", dtype=AMP):
                 if use_aux:
                     s, c, h = masked_nll(model, x, ins, y, m, return_hidden=True)

@@ -26,6 +26,10 @@ def main():
     ap.add_argument("--bars", type=int, default=32)
     ap.add_argument("--seed", type=int, default=2026)
     ap.add_argument("--out", default="cases.pkl")
+    ap.add_argument("--split", default="test", choices=["test", "valid"],
+                    help="valid = cases for selecting inference settings (never the test split)")
+    ap.add_argument("--exclude", default="",
+                    help="comma list of case files in --data; pieces (md5) used there are not eligible")
     ap.add_argument("--penalty", type=float, default=None,
                     help="segmentation penalty override (sensitivity analysis); default = calibrated value")
     a = ap.parse_args()
@@ -34,10 +38,18 @@ def main():
     if a.penalty is not None:
         meta["penalty"] = a.penalty
     binning = Binning.load(f"{a.data}/bins.json")
-    test = pickle.load(open(f"{a.data}/pieces_test.pkl", "rb"))
+    test = pickle.load(open(f"{a.data}/pieces_{a.split}.pkl", "rb"))
     rng = np.random.default_rng(a.seed)
+    used = set()
+    for ex in filter(None, a.exclude.split(",")):
+        for c in pickle.load(open(f"{a.data}/{ex}", "rb"))["real"]:
+            used.add(c["md5"])
+    if used:
+        print(f"excluding {len(used)} pieces already used in {a.exclude}")
     cands = []
     for p in test:
+        if p["md5"] in used:
+            continue
         if p["n_bars"] < a.bars:
             continue
         notes = p["notes"][p["notes"][:, 0] < a.bars * 16]

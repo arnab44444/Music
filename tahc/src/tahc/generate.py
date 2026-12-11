@@ -36,7 +36,10 @@ def _sample(logits, temperature, top_p, gen_mask, rng_gen):
 
 @torch.no_grad()
 def generate(model, variant, cases, ctx=1024, keep=512, temperature=1.0, top_p=0.95, seed=0,
-             max_tokens_per_bar=512, device="cuda"):
+             max_tokens_per_bar=512, device="cuda", cfg_w=None):
+    """cfg_w: classifier-free guidance weight on the plan (None = off). The unconditional stream
+    is the same sequence with every control token replaced by PAD (as in --cond_drop training);
+    logits = l_uncond + cfg_w * (l_cond - l_uncond). Tempo is kept in both streams."""
     model.eval()
     B = len(cases)
     g = torch.Generator(device=device).manual_seed(seed)
@@ -59,12 +62,23 @@ def generate(model, variant, cases, ctx=1024, keep=512, temperature=1.0, top_p=0
     from .model import amp_dtype
     dtype = amp_dtype()
 
+    def forward(ids, ins, caches, t0):
+        if cfg_w is None:
+            with torch.autocast("cuda", dtype=dtype):
+                return model(ids, ins, caches=caches, t0=t0)[:, -1]
+        ctrl = ids >= VOCAB.music_end  # plan control tokens (Tempo/BOS are below music_end)
+        ids2 = torch.cat([ids, ids.masked_fill(ctrl, VOCAB.PAD)])
+        ins2 = torch.cat([ins, ins.masked_fill(ctrl, 0)])
+        with torch.autocast("cuda", dtype=dtype):
+            lg = model(ids2, ins2, caches=caches, t0=t0)[:, -1].float()
+        lc, lu = lg[:B], lg[B:]
+        return lu + cfg_w * (lc - lu)
+
     def prefill(ids_list, inst_list):
         ids = torch.tensor(ids_list, device=device)
         ins = torch.tensor(inst_list, device=device, dtype=torch.int32)
-        caches = model.new_cache(B, device, dtype)
-        with torch.autocast("cuda", dtype=dtype):
-            logits = model(ids, ins, caches=caches, t0=0)[:, -1]
+        caches = model.new_cache(B if cfg_w is None else 2 * B, device, dtype)
+        logits = forward(ids, ins, caches, 0)
         return caches, ids.shape[1], logits
 
     caches, T, logits = prefill(ctx_ids, ctx_inst)
@@ -123,7 +137,6 @@ def generate(model, variant, cases, ctx=1024, keep=512, temperature=1.0, top_p=0
             continue
         ids = torch.tensor(step_ids, device=device)[:, None]
         ins = torch.tensor(step_inst, device=device, dtype=torch.int32)[:, None]
-        with torch.autocast("cuda", dtype=dtype):
-            logits = model(ids, ins, caches=caches, t0=T)[:, -1]
+        logits = forward(ids, ins, caches, T)
         T += 1
     return bodies, info

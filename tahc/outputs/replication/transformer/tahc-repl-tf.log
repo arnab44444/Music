@@ -1,0 +1,50 @@
+[{"stream_name":"stdout","time":1.8398449590000001,"data":"Sun Dec  6 18:36:37 2026       \n"}
+,{"stream_name":"stdout","time":1.839904705,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.839911602,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":1.8399155170000001,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.83991916,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":1.8399225559999999,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":1.839925907,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":1.839930931,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":1.921720522,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.921752252,"data":"| N/A   54C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.9217573890000001,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.921762453,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.9217710609999998,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.921776506,"data":"| N/A   53C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.9217819569999999,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.921787283,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.922520075,"data":"\n"}
+,{"stream_name":"stdout","time":1.922539469,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.9225446339999999,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":1.9225498669999999,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":1.922555214,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":1.922560439,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":1.924122477,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":1.9241370789999999,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stderr","time":20.509467761,"data":"/kaggle/working/replicate_base.py:54: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True\n"}
+,{"stream_name":"stderr","time":20.509501622,"data":"  self.enc = nn.TransformerEncoder(layer, layers)\n"}
+,{"stream_name":"stdout","time":342.471793601,"data":"{\"stage\": 1, \"epoch\": 1, \"val_ce\": 1.4314994455973307, \"steps\": 9197, \"sec\": 314.24251985549927}\n"}
+,{"stream_name":"stdout","time":655.339186899,"data":"{\"stage\": 1, \"epoch\": 2, \"val_ce\": 1.3948873494466145, \"steps\": 9197, \"sec\": 312.8671932220459}\n"}
+,{"stream_name":"stdout","time":967.989961565,"data":"{\"stage\": 1, \"epoch\": 3, \"val_ce\": 1.3750331217447918, \"steps\": 9197, \"sec\": 312.650279045105}\n"}
+,{"stream_name":"stdout","time":1280.491275492,"data":"{\"stage\": 1, \"epoch\": 4, \"val_ce\": 1.362462392171224, \"steps\": 9197, \"sec\": 312.5010950565338}\n"}
+,{"stream_name":"stdout","time":1593.065183255,"data":"{\"stage\": 1, \"epoch\": 5, \"val_ce\": 1.3544406229654948, \"steps\": 9197, \"sec\": 312.5734112262726}\n"}
+,{"stream_name":"stdout","time":1905.557277442,"data":"{\"stage\": 1, \"epoch\": 6, \"val_ce\": 1.3473184661865234, \"steps\": 9197, \"sec\": 312.49170994758606}\n"}
+,{"stream_name":"stdout","time":2217.975331774,"data":"{\"stage\": 1, \"epoch\": 7, \"val_ce\": 1.3467990519205728, \"steps\": 9197, \"sec\": 312.41756892204285}\n"}
+,{"stream_name":"stdout","time":2530.709406929,"data":"{\"stage\": 1, \"epoch\": 8, \"val_ce\": 1.3401785227457683, \"steps\": 9197, \"sec\": 312.7336325645447}\n"}
+,{"stream_name":"stdout","time":2844.137063859,"data":"{\"stage\": 1, \"epoch\": 9, \"val_ce\": 1.3387772267659506, \"steps\": 9197, \"sec\": 313.4272997379303}\n"}
+,{"stream_name":"stdout","time":3156.766481691,"data":"{\"stage\": 1, \"epoch\": 10, \"val_ce\": 1.3339612579345703, \"steps\": 9197, \"sec\": 312.6289665699005}\n"}
+,{"stream_name":"stdout","time":3471.790356725,"data":"{\"stage\": 2, \"epoch\": 1, \"val_ce\": 1.3530050896309518, \"steps\": 9197, \"sec\": 314.8286371231079}\n"}
+,{"stream_name":"stdout","time":3787.06075941,"data":"{\"stage\": 2, \"epoch\": 2, \"val_ce\": 1.3535731650687552, \"steps\": 9197, \"sec\": 315.27010703086853}\n"}
+,{"stream_name":"stdout","time":4101.869753231,"data":"{\"stage\": 2, \"epoch\": 3, \"val_ce\": 1.352594550880226, \"steps\": 9197, \"sec\": 314.8085141181946}\n"}
+,{"stream_name":"stdout","time":4416.388493709,"data":"{\"stage\": 2, \"epoch\": 4, \"val_ce\": 1.3545379587121913, \"steps\": 9197, \"sec\": 314.51845145225525}\n"}
+,{"stream_name":"stdout","time":4731.709015728,"data":"{\"stage\": 2, \"epoch\": 5, \"val_ce\": 1.3534301964012352, \"steps\": 9197, \"sec\": 315.32031631469727}\n"}
+,{"stream_name":"stdout","time":4745.881184554,"data":"GENERATED {\"nps\": 15.717582903203105, \"poly\": 85.87818635419954, \"dar\": 0.5722222222222222} HUMAN {\"nps\": 15.7501671458778, \"poly\": 91.69204348523114}\n"}
+,{"stream_name":"stdout","time":4751.508874689,"data":"exit 0\n"}
+,{"stream_name":"stderr","time":4754.404005166,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4754.404039516,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4754.894818002,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4754.894842587,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4756.063141316,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4757.479870586,"data":"[NbConvertApp] Writing 275500 bytes to __results__.html\n"}
+]

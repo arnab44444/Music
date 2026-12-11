@@ -92,6 +92,104 @@ parser from generator, honest reporting. Weaknesses / risks:
   128 artist-distinct 64-bar test excerpts (`cases_h64.pkl`, seed 2027), real plans only.
   Because these were added after seeing results, they are reported as secondary analyses.
 
+- 2026-12-08: Large-model lookahead s0 (59M) crashed at step ~5800 when drive E: filled up; the
+  driver then evaluated the early best.pt (step 4000). That evaluation was stopped and deleted
+  before completion; the run was resumed exactly from resume.pt (step 4000) and completed.
+  Driver and run_queue now evaluate only runs with done.json.
+- 2026-12-08 (after all main results were available; written BEFORE any of the following was
+  trained). Three follow-up variants targeting weaknesses observed in the main study. They are
+  post hoc and reported as secondary/exploratory, with all original results unchanged.
+  Design choices below are fixed now and will not be tuned on test data.
+  (a) `gated` lookahead (motivated by C2's premature instrument entries, entry_early +0.095):
+      identical to C2 except that the next-section controls are revealed only when the change
+      is <= GATE = 2 bars away; otherwise the N block repeats the current controls and BTC is
+      BTC_3 ("more than 2 bars"). GATE = 2 chosen a priori (the same 2-bar boundary window as
+      the transition metrics and the aux-loss weighting). Same vocabulary, block length (9) and
+      parameters as C2.
+  (b) `fullplan` (reviewer question "why not show the whole plan", FIGARO-like): per-bar block =
+      C block + BTC; the header lists the remaining plan from the section of the window's first
+      bar, FP_K = 8 entries of (N_Inst N_Den N_Poly N_Reg BTC_len) padded with END entries
+      (section length clipped at 9 bars). Header 42 tokens (body context 983 vs 1013-1019
+      tokens for the other variants; noted as a minor confound for NLL).
+  (c) Classifier-free guidance on the plan (`lookaheadcfg`), motivated by weak adherence on
+      contrast/swap plans: C2 trained with control dropout p = 0.1 (per window, all control
+      tokens replaced by PAD, Tempo kept; p fixed a priori, the common CFG default). Sampling:
+      logits = l_uncond + w (l_cond - l_uncond). w is selected ONLY on validation cases
+      (`cases_valid.pkl`: 128 artist-distinct 32-bar excerpts per set from the validation
+      split, seed 2026) using seed-0 weights, grid w in {1, 1.5, 2, 3}, criterion = mean over
+      {real, swap, contrast} of mean(den_acc1, poly_acc1, reg_acc1, inst_f1), ties within 0.005
+      -> smaller w (scripts/cfg_select.py). The chosen w* is then applied once to all three
+      seeds on the test cases; w = 1 (no guidance) is also reported, so the effect of dropout
+      training and of guidance are separated.
+  All three: 25.4M Transformer, 20k steps, seeds 0-2, trained locally (RTX 3060, bf16) like the
+  main 25M runs; evaluated on the same frozen test cases.
+  Also added: large (59M) seed 1 for static/section/lookahead (Kaggle T4, fp16; seed 0 was
+  trained locally in bf16 - hardware differs between seeds, disclosed) and replication seeds 1-2.
+
+- 2026-12-10: CONFIRMATORY re-test of the post-hoc follow-ups (written before the confirmation
+  cases were generated or any model was run on them). Because `gated`, `fullplan` and CFG were
+  designed after the main results and first evaluated on the main test cases, their effects are
+  re-tested on a fresh, never-used case set: `cases_confirm.pkl` (scripts/make_cases.py,
+  seed 3031, test split, 256 artist-distinct 32-bar excerpts, excluding every piece used in
+  `cases.pkl`; swap and contrast plans built as before). Models, checkpoints and w* = 2 are
+  frozen. Each statistic: per case, metric averaged over seeds 0-2; one-sided Wilcoxon
+  signed-rank; Holm over the six primary hypotheses; alpha = 0.05. Direction fixed from the
+  exploratory results:
+    H1 cfg_w2 > lookahead, contrast den_acc1
+    H2 cfg_w2 < lookahead, swap inst_forbidden
+    H3 cfg_w2 > lookahead, real eos_suppressed   (the cost of guidance)
+    H4 gated > lookahead, contrast den_acc1
+    H5 fullplan < lookahead, contrast den_acc1
+    H6 fullplan > lookahead, real eos_suppressed
+  Everything else on this set is reported descriptively. Whatever the outcome, both the
+  exploratory and the confirmatory results are reported.
+
+- 2026-12-10: EXTERNAL BASELINE, FIGARO (von Ruette et al., ICLR 2023), public `figaro-expert`
+  checkpoint (MIT licence, github.com/dvruette/figaro), run unchanged in its own environment
+  (torch 2.1.2, pytorch-lightning 2.1, transformers 4.37). Conditioning: FIGARO's own expert
+  description of the source excerpt, with per-bar Note Density, Mean Pitch and Instrument tokens
+  replaced by our plan targets (density-bin centre / 48 positions; register-bin centre; family
+  -> GM program 8f; scripts/external/figaro_prep.py). Not controllable in FIGARO: polyphony.
+  FIGARO additionally receives the excerpt's chords, mean velocity and mean duration (extra
+  information our models do not get). Decoding: FIGARO's sampling loop and temperature 0.8, max
+  16000 tokens; the only change is the protocol rule applied to all our models (no EOS before
+  the plan's last bar). Scored with our metric code. LEAKAGE: FIGARO was trained on LMD-full;
+  214/256 of our test pieces (and 207/256 confirmation pieces) are in FIGARO's training split.
+  Results are therefore reported (a) on all main test cases (FIGARO advantaged) and (b) on the
+  pieces in none of FIGARO's training data: 42 main-test pieces + 49 confirmation pieces
+  (confirmation set generated for these pieces only).
+
+- 2026-12-11: FIGARO results logged (outputs/tables/figaro_unseen_tests.csv, 91 unseen pieces,
+  two-sided Wilcoxon, Holm over 24 tests). cfg_w2 > FIGARO on contrast den_acc1 (.692 vs .612)
+  and swap inst_f1; FIGARO < cfg_w2 on inst_forbidden (real and swap); other differences n.s.
+  Plain lookahead < FIGARO on contrast den_acc1.
+
+- 2026-12-12: LISTENING STUDY PRE-REGISTRATION (written before any listener data exists;
+  code in tahc/listening/, see its README). Requested by the user after all computational work.
+  Stimuli (select_stimuli.py, seed 20261212): only the 91 FIGARO-unseen pieces. Task A (quality,
+  MUSHRA-like, no labelled reference): 24 real-set cases x 5 conditions {real excerpt,
+  lookahead, cfg_w2, section, figaro}, 8 bars around the first planned section boundary.
+  Task B (control audibility): 16 other cases, contrast plan, 8 bars with the planned density
+  change (bin 2 <-> 6) in the middle, direction balanced (8 up / 8 down); 4 conditions, Latin
+  square over 4 listener groups (each listener hears each case once, each system 4 times).
+  2 catch trials (4 bars music + 4 bars silence). One training seed per case drawn at random
+  for our systems. All clips canonicalised identically (16th grid, GM program 8 x family,
+  velocity 80, case tempo), rendered with MuseScore General SF3 (symusic 0.5.8), -20 LUFS,
+  anonymous file names. Listeners: target 40 (simulation power, assumed effects: A3 .97,
+  B1 1.0 at N=40), adults, anonymous, no personal data, browser study (site/).
+  Each listener: 18 Task-B trials (5-point: second half much sparser .. much busier than the
+  first) then 10 random Task-A pages (two 0-100 sliders: overall quality = primary; coherence =
+  secondary). Every clip must be heard to the end; every slider moved.
+  Exclusions: incomplete, duplicate, or any catch trial rated > -1.
+  Analysis (analyze_listening.py): linear mixed model, crossed random intercepts for listener and
+  item. Primary Task A (quality, two-sided, Holm over 3): A1 cfg_w2 vs lookahead, A2 cfg_w2 vs
+  figaro, A3 lookahead vs section. Task B score = rating x planned direction; primary (Holm over
+  2): B1 cfg_w2 > lookahead (one-sided), B2 cfg_w2 vs figaro (two-sided). Sensitivity:
+  headphone users only; excluding reported hearing problems. All results reported whatever the
+  outcome. Limitations stated in advance: MIDI rendered with one General-MIDI soundfont, family-
+  level instruments and fixed velocity remove expressive detail for all systems including the
+  real excerpt; FIGARO is disadvantaged on timbre detail it would otherwise produce.
+
 ## 6. Statistics plan (frozen before the main runs)
 
 - Unit of analysis: test case (32-bar plan); metrics averaged within case, then over cases.

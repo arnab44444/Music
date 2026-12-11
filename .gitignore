@@ -24,3 +24,15 @@ tahc/outputs/kaggle_*/*/code/
 
 # third-party paper (cited, not redistributed)
 s44163-*.pdf
+
+# listening study: blinding key and salt must never be published
+tahc/listening/key.json
+tahc/listening/salt.txt
+results/
+
+# third-party material and local tools (not redistributed)
+tahc/journal/
+humanizer_academic.rar
+
+# frozen case files are released (cited in the paper's Data availability statement)
+!data/dataset/cases*.pkl

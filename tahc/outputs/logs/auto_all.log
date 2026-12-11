@@ -1,0 +1,370 @@
+﻿[2026-12-08 04:11:07] auto_all started (checks every 10 minutes; Ctrl+C to stop)
+[2026-12-08 04:11:26] local: nothing running and 11 work items left -> starting driver
+[2026-12-08 04:11:29] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 04:11:31] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 04:11:32] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 04:11:34] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 04:21:53] local: nothing running and 11 work items left -> starting driver
+[2026-12-08 04:21:56] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 04:21:57] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 04:21:59] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 04:22:02] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 04:32:21] local: running, 11 work items left
+[2026-12-08 04:32:23] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 04:32:25] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 04:32:26] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 04:32:29] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 04:42:46] local: running, 11 work items left
+[2026-12-08 04:42:49] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 04:42:51] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 04:42:52] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 04:42:55] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 04:53:12] local: running, 11 work items left
+[2026-12-08 04:53:15] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 04:53:16] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 04:53:17] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 04:53:19] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 05:03:38] local: running, 11 work items left
+[2026-12-08 05:03:41] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 05:03:43] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 05:03:44] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 05:03:46] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 05:14:05] local: running, 11 work items left
+[2026-12-08 05:14:07] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 05:14:08] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 05:14:09] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 05:14:12] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 05:24:30] local: running, 11 work items left
+[2026-12-08 05:24:33] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 05:24:36] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 05:24:38] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 05:24:40] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 05:34:58] local: running, 11 work items left
+[2026-12-08 05:34:59] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 05:35:01] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 05:35:02] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 05:35:04] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 05:45:24] local: running, 11 work items left
+[2026-12-08 05:45:27] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 05:45:29] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 05:45:31] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 05:45:33] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 05:55:54] local: running, 11 work items left
+[2026-12-08 05:55:58] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 05:56:00] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 05:56:03] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 05:56:06] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 06:06:27] local: running, 11 work items left
+[2026-12-08 06:06:29] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 06:06:31] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 06:06:34] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 06:06:37] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 06:16:56] local: running, 10 work items left
+[2026-12-08 06:16:58] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 06:17:00] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 06:17:02] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 06:17:05] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 06:27:23] local: running, 10 work items left
+[2026-12-08 06:27:24] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 06:27:26] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 06:27:27] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 06:27:30] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 06:37:49] local: running, 10 work items left
+[2026-12-08 06:37:51] kaggle: joytu4/tahc-repl-seeds RUNNING
+[2026-12-08 06:37:53] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 06:37:54] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 06:37:56] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 06:48:15] local: running, 10 work items left
+[2026-12-08 06:48:30] kaggle: joytu4/tahc-repl-seeds finished (COMPLETE), outputs downloaded to E:\music\tahc\outputs\replication\seeds
+[2026-12-08 06:48:32] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 06:48:33] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 06:48:36] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 06:58:51] local: running, 10 work items left
+[2026-12-08 06:58:52] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 06:58:54] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 06:58:57] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 07:09:14] local: running, 10 work items left
+[2026-12-08 07:09:16] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 07:09:17] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 07:09:20] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 07:19:37] local: running, 10 work items left
+[2026-12-08 07:19:38] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 07:19:40] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 07:19:42] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 07:30:01] local: running, 10 work items left
+[2026-12-08 07:30:03] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 07:30:05] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 07:30:08] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 07:40:27] local: running, 10 work items left
+[2026-12-08 07:40:29] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 07:40:31] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 07:40:33] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 07:50:49] local: running, 10 work items left
+[2026-12-08 07:50:51] kaggle: arnabbiswas4444/tahc-large-static-s1 RUNNING
+[2026-12-08 07:50:52] kaggle: arnabbiswas4444/tahc-large-section-s2 RUNNING
+[2026-12-08 07:50:55] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 08:01:15] local: running, 9 work items left
+[2026-12-08 08:02:03] kaggle: arnabbiswas4444/tahc-large-static-s1 finished (COMPLETE), outputs downloaded to E:\music\tahc\outputs\kaggle_large\static_s1
+[2026-12-08 08:02:56] kaggle: arnabbiswas4444/tahc-large-section-s2 finished (COMPLETE), outputs downloaded to E:\music\tahc\outputs\kaggle_large\section_s2
+[2026-12-08 08:02:58] kaggle: pushed arnabbiswas4444/tahc-large-lookahead-s2
+[2026-12-08 08:03:01] kaggle: pushed arnabbiswas4444/tahc-large-section-s1
+[2026-12-08 08:03:04] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 08:13:21] local: running, 11 work items left
+[2026-12-08 08:13:23] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 08:13:25] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 08:13:28] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 08:23:46] local: running, 11 work items left
+[2026-12-08 08:23:48] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 08:23:50] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 08:23:53] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 08:34:10] local: running, 11 work items left
+[2026-12-08 08:34:11] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 08:34:13] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 08:34:16] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 08:44:35] local: running, 11 work items left
+[2026-12-08 08:44:36] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 08:44:39] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 08:44:41] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 08:55:00] local: running, 11 work items left
+[2026-12-08 08:55:01] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 08:55:03] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 08:55:05] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 09:05:24] local: nothing running and 11 work items left -> starting driver
+[2026-12-08 09:05:26] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 09:05:27] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 09:05:30] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 09:15:50] local: nothing running and 11 work items left -> starting driver
+[2026-12-08 09:15:51] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 09:15:53] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 09:15:56] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 09:26:17] local: running, 11 work items left
+[2026-12-08 09:26:19] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 09:26:22] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 09:26:24] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 09:36:43] local: running, 11 work items left
+[2026-12-08 09:36:46] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 09:36:48] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 09:36:51] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 09:47:10] local: running, 10 work items left
+[2026-12-08 09:47:11] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 09:47:12] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 09:47:16] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 09:57:34] local: running, 10 work items left
+[2026-12-08 09:57:36] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 09:57:38] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 09:57:40] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 10:08:00] local: running, 10 work items left
+[2026-12-08 10:08:02] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 10:08:04] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 10:08:08] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 10:18:27] local: running, 10 work items left
+[2026-12-08 10:18:28] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 10:18:30] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 10:18:32] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 10:28:50] local: running, 10 work items left
+[2026-12-08 10:28:52] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 10:28:54] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 10:28:56] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 10:39:14] local: running, 9 work items left
+[2026-12-08 10:39:16] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 10:39:18] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 10:39:21] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 10:49:39] local: running, 9 work items left
+[2026-12-08 10:49:40] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 10:49:42] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 10:49:45] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 11:00:03] local: running, 9 work items left
+[2026-12-08 11:00:04] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 11:00:07] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 11:00:10] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 11:10:31] local: running, 9 work items left
+[2026-12-08 11:10:33] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 11:10:36] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 11:10:38] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 11:20:56] local: running, 9 work items left
+[2026-12-08 11:20:59] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 11:21:00] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 11:21:03] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 11:31:23] local: running, 8 work items left
+[2026-12-08 11:31:24] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 11:31:26] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 11:31:29] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 11:41:47] local: running, 8 work items left
+[2026-12-08 11:41:49] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 11:41:50] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 11:41:53] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 11:52:10] local: running, 8 work items left
+[2026-12-08 11:52:11] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 RUNNING
+[2026-12-08 11:52:13] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 11:52:15] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 12:02:31] local: running, 8 work items left
+[2026-12-08 12:03:20] kaggle: arnabbiswas4444/tahc-large-lookahead-s2 finished (COMPLETE), outputs downloaded to E:\music\tahc\outputs\kaggle_large\lookahead_s2
+[2026-12-08 12:03:22] kaggle: arnabbiswas4444/tahc-large-section-s1 RUNNING
+[2026-12-08 12:03:26] kaggle: pushed arnabbiswas4444/tahc-large-lookahead-s1
+[2026-12-08 12:03:28] kaggle: arnabbiswas4444/tahc-large-static-s2 waiting (Kernel push error: Maximum batch GPU session count of 2 reached.)
+[2026-12-08 12:13:48] local: running, 9 work items left
+[2026-12-08 12:14:42] kaggle: arnabbiswas4444/tahc-large-section-s1 finished (COMPLETE), outputs downloaded to E:\music\tahc\outputs\kaggle_large\section_s1
+[2026-12-08 12:14:43] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 12:14:46] kaggle: pushed arnabbiswas4444/tahc-large-static-s2
+[2026-12-08 12:25:02] local: running, 10 work items left
+[2026-12-08 12:25:03] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 12:25:05] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 12:35:21] local: running, 10 work items left
+[2026-12-08 12:35:22] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 12:35:24] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 12:45:40] local: running, 10 work items left
+[2026-12-08 12:45:42] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 12:45:44] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 12:56:02] local: running, 10 work items left
+[2026-12-08 12:56:04] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 12:56:05] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 13:06:23] local: running, 10 work items left
+[2026-12-08 13:06:25] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 13:06:27] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 13:16:42] local: running, 9 work items left
+[2026-12-08 13:16:44] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 13:16:46] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 13:27:01] local: running, 9 work items left
+[2026-12-08 13:27:03] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 13:27:04] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 13:37:21] local: running, 9 work items left
+[2026-12-08 13:37:22] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 13:37:23] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 13:47:39] local: running, 9 work items left
+[2026-12-08 13:47:41] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 13:47:43] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 13:58:00] local: running, 9 work items left
+[2026-12-08 13:58:01] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 13:58:02] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 14:08:17] local: running, 9 work items left
+[2026-12-08 14:08:19] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 14:08:21] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 14:18:37] local: running, 9 work items left
+[2026-12-08 14:18:39] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 14:18:40] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 14:28:57] local: running, 9 work items left
+[2026-12-08 14:28:59] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 14:29:00] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 14:39:15] local: running, 9 work items left
+[2026-12-08 14:39:17] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 14:39:18] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 14:49:38] local: running, 9 work items left
+[2026-12-08 14:49:40] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 14:49:42] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 15:00:02] local: running, 9 work items left
+[2026-12-08 15:00:04] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 15:00:06] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 15:10:22] local: running, 8 work items left
+[2026-12-08 15:10:24] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 15:10:25] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 15:20:42] local: running, 8 work items left
+[2026-12-08 15:20:43] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 15:20:45] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 15:31:01] local: running, 8 work items left
+[2026-12-08 15:31:02] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 RUNNING
+[2026-12-08 15:31:05] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 15:41:22] local: running, 8 work items left
+[2026-12-08 15:42:08] kaggle: arnabbiswas4444/tahc-large-lookahead-s1 finished (COMPLETE), outputs downloaded to E:\music\tahc\outputs\kaggle_large\lookahead_s1
+[2026-12-08 15:42:10] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 15:52:26] local: running, 9 work items left
+[2026-12-08 15:52:28] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 16:02:44] local: running, 9 work items left
+[2026-12-08 16:02:45] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 16:13:02] local: running, 9 work items left
+[2026-12-08 16:13:03] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 16:23:19] local: running, 9 work items left
+[2026-12-08 16:23:21] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 16:33:35] local: running, 9 work items left
+[2026-12-08 16:33:37] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 16:43:54] local: running, 9 work items left
+[2026-12-08 16:43:56] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 16:54:12] local: running, 8 work items left
+[2026-12-08 16:54:14] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 17:04:29] local: running, 8 work items left
+[2026-12-08 17:04:31] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 17:14:46] local: running, 8 work items left
+[2026-12-08 17:14:49] kaggle: arnabbiswas4444/tahc-large-static-s2 QUEUED
+[2026-12-08 17:25:05] local: running, 8 work items left
+[2026-12-08 17:25:09] kaggle: arnabbiswas4444/tahc-large-static-s2 finished (CANCEL_ACKNOWLEDGED), outputs downloaded to E:\music\tahc\outputs\kaggle_large\static_s2
+[2026-12-08 17:25:09] WARNING: arnabbiswas4444/tahc-large-static-s2 ended with CANCEL_ACKNOWLEDGED - check its log in E:\music\tahc\outputs\kaggle_large\static_s2
+[2026-12-08 17:35:25] local: running, 8 work items left
+[2026-12-08 17:45:39] local: running, 8 work items left
+[2026-12-08 17:55:58] local: running, 8 work items left
+[2026-12-08 18:06:17] local: running, 8 work items left
+[2026-12-08 18:16:36] local: running, 8 work items left
+[2026-12-08 18:26:59] local: running, 8 work items left
+[2026-12-08 18:37:20] local: running, 8 work items left
+[2026-12-08 18:47:36] local: running, 7 work items left
+[2026-12-08 18:57:52] local: running, 7 work items left
+[2026-12-08 19:08:12] local: running, 7 work items left
+[2026-12-08 19:18:29] local: running, 7 work items left
+[2026-12-08 19:28:48] local: running, 7 work items left
+[2026-12-08 19:39:02] local: running, 7 work items left
+[2026-12-08 19:49:15] local: nothing running and 11 work items left -> starting driver
+[2026-12-08 19:59:33] local: nothing running and 11 work items left -> starting driver
+[2026-12-08 20:09:54] local: running, 11 work items left
+[2026-12-08 20:20:12] local: running, 11 work items left
+[2026-12-08 20:30:32] local: running, 11 work items left
+[2026-12-08 20:40:53] local: running, 11 work items left
+[2026-12-08 20:51:09] local: running, 9 work items left
+[2026-12-08 21:01:32] local: running, 9 work items left
+[2026-12-08 21:11:52] local: running, 9 work items left
+[2026-12-08 21:22:11] local: running, 7 work items left
+[2026-12-08 21:32:33] local: running, 7 work items left
+[2026-12-08 21:42:54] local: running, 7 work items left
+[2026-12-08 21:53:10] local: running, 5 work items left
+[2026-12-08 22:03:28] local: running, 5 work items left
+[2026-12-08 22:13:47] local: running, 5 work items left
+[2026-12-08 22:24:10] local: running, 5 work items left
+[2026-12-08 22:34:34] local: running, 5 work items left
+[2026-12-08 22:44:54] local: running, 4 work items left
+[2026-12-08 22:55:14] local: running, 4 work items left
+[2026-12-08 23:05:33] local: running, 4 work items left
+[2026-12-08 23:15:51] local: running, 4 work items left
+[2026-12-08 23:26:11] local: running, 4 work items left
+[2026-12-08 23:36:31] local: running, 4 work items left
+[2026-12-08 23:46:49] local: running, 4 work items left
+[2026-12-08 23:57:07] local: running, 4 work items left
+[2026-12-09 00:07:30] local: running, 4 work items left
+[2026-12-09 00:17:50] local: running, 4 work items left
+[2026-12-09 00:28:11] local: running, 3 work items left
+[2026-12-09 00:38:33] local: running, 3 work items left
+[2026-12-09 00:48:51] local: running, 3 work items left
+[2026-12-09 00:59:10] local: running, 5 work items left
+[2026-12-09 01:09:29] local: running, 5 work items left
+[2026-12-09 01:19:50] local: running, 4 work items left
+[2026-12-09 01:30:10] local: running, 4 work items left
+[2026-12-09 01:40:33] local: running, 3 work items left
+[2026-12-09 01:50:52] local: running, 2 work items left
+[2026-12-09 02:01:10] local: running, 2 work items left
+[2026-12-09 02:11:31] local: running, 2 work items left
+[2026-12-09 02:21:50] local: running, 2 work items left
+[2026-12-09 02:32:10] local: running, 2 work items left
+[2026-12-09 02:42:29] local: running, 2 work items left
+[2026-12-09 02:52:50] local: running, 2 work items left
+[2026-12-09 03:03:10] local: running, 2 work items left
+[2026-12-09 03:13:31] local: running, 2 work items left
+[2026-12-09 03:23:52] local: running, 2 work items left
+[2026-12-09 03:34:09] local: running, 2 work items left
+[2026-12-09 03:44:29] local: running, 2 work items left
+[2026-12-09 03:54:50] local: running, 2 work items left
+[2026-12-09 04:05:08] local: running, 2 work items left
+[2026-12-09 04:15:26] local: running, 2 work items left
+[2026-12-09 04:25:44] local: running, 2 work items left
+[2026-12-09 04:36:04] local: running, 2 work items left
+[2026-12-09 04:46:21] local: running, 2 work items left
+[2026-12-09 04:56:38] local: running, 2 work items left
+[2026-12-09 05:06:58] local: running, 2 work items left
+[2026-12-09 05:17:18] local: running, 2 work items left
+[2026-12-09 05:27:37] local: running, 2 work items left
+[2026-12-09 05:37:56] local: running, 1 work items left
+[2026-12-09 05:48:18] local: running, 1 work items left
+[2026-12-09 05:58:39] local: running, 1 work items left
+[2026-12-09 06:08:59] local: running, 1 work items left
+[2026-12-09 06:19:20] local: running, 1 work items left
+[2026-12-09 06:29:40] local: running, 1 work items left
+[2026-12-09 06:39:56] local: all local work finished
+[2026-12-09 06:39:56] ALL EXPERIMENT WORK IS FINISHED (local + Kaggle). auto_all stopping.
+[2026-12-09 06:39:57] auto_all started (checks every 10 minutes; Ctrl+C to stop)
+[2026-12-09 06:40:14] local: all local work finished
+[2026-12-09 06:40:14] ALL EXPERIMENT WORK IS FINISHED (local + Kaggle). auto_all stopping.

@@ -87,35 +87,29 @@ Some scripts contain hard-coded Windows paths (`E:/music/...`), e.g. `compress_t
 6. Do not commit raw MIDI, tokenised data, or checkpoints (licence and size).
 7. Results in the summary PDF are **preliminary**. Always re-read `outputs/tables/` for current numbers.
 
-## 7. Status (2026-12-06)
+## 7. Status (2026-12-09, 06:35): ALL EXPERIMENTS FINISHED
 
-| Item | Status |
-|---|---|
-| Data pipeline, splits, leakage audit, frozen test cases, metrics, stats code, unit tests | Done |
-| Transformer C0 / C1 / C2, 3 seeds: train + NLL + generation eval | Done |
-| LSTM static, 3 seeds | Trained and evaluated (seed 2 just finished; re-run `analyze.py` to include it) |
-| C2a `btc` ablation | Seed 0 done; seed 1 training **failed (exit 1, check its log)**; seed 2 training |
-| Small / medium Transformers (Kaggle) | Trained + NLL; local generation eval partly done |
-| `lookaheadaux` (auxiliary loss), base-paper replication (RQ5) | Kaggle kernels prepared (`kernel_tahc-medium-aux`, `kernel_tahc-repl-*`); results not yet in `outputs/` |
-| Secondary test sets (h64, segmentation, POP909) | Cases built; real-music reference rows done; model evaluations pending |
-| Manuscript | Not started |
+Every planned run is trained and evaluated (log integrity checked: all runs reach 20k steps with
+no gaps; all eval files complete). Includes: main C0/C1/C2/btc/LSTM/aux (3 seeds), small/medium
+(Kaggle), large 59M static/section/lookahead x 3 seeds (s0 + static s2 local bf16, others Kaggle
+T4 fp16; large s1/s2 NLL computed locally), h64, POP909, segmentation sensitivity, follow-ups
+gated/fullplan/lookaheadcfg x 3 seeds, CFG w* = 2 chosen on validation (outputs/cfg_choice.json)
+and test evals `outputs/eval/transformer_lookaheadcfg_s*_w2`, replication LSTM s0-2 and
+Transformer s0-2 (s2 local). Nothing is running. Next: analysis, figures, manuscript (§9).
+## 8. Main findings so far
 
-## 8. Main findings so far (preliminary)
+- C1 vs C0: large, significant gains in adherence and transition sharpness; holds at 3M-59M.
+- C2 vs C1: not sharper; earlier entries (timeliness vs anticipation trade-off), better register,
+  far fewer early-EOS attempts (plan-length awareness).
+- No measurable cost in test NLL across variants. Contrast plans are hard for all models (~0.5).
+- Replication: no LSTM "temporal collapse"; base-paper human baseline not reproducible.
 
-- C1 vs C0: large, significant gains in adherence and transition sharpness. The static model barely changes at boundaries.
-- C2 vs C1: **not** sharper. It anticipates changes earlier, improves instrument entry/exit, and almost removes early EOS.
-  This is the most interesting result and probably the paper's story (a trade-off between timeliness and anticipation).
-- No measurable cost in test NLL across variants.
-- Parameter-matched LSTM: no "temporal collapse", but much worse modelling (NLL 0.96 vs 0.48) and poor plan following.
+## 9. Next steps (when all runs are in)
 
-## 9. Next steps
-
-1. Fix and re-run `btc` seed 1; finish seed 2; re-run `analyze.py`.
-2. Collect Kaggle outputs for `lookaheadaux` and the replication; evaluate them locally.
-3. Evaluate the main models on h64, segmentation variants and POP909.
-4. Freeze the tables, then start the manuscript (structure follows `research_design.md` RQ1–RQ5).
-5. Co-authors: choose the target journal (see §9 of the summary PDF).
-
+1. Extend `analyze.py` (or new scripts) for: scale (small/medium/large, seeds), h64, POP909,
+   segmentation sensitivity, aux, follow-up variants (gated/fullplan/CFG), replication seeds.
+2. Figures; fill "?" cells of `tahc/docs/related_work_matrix.md` from the papers.
+3. Manuscript. Human listening study ONLY if the user explicitly asks, after the research is done.
 ## 10. Environment
 
 Windows 11, Python 3.14, PyTorch 2.14 (CUDA 12.6), symusic 0.6.0, NumPy 2.5, SciPy 1.18;

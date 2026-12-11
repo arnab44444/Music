@@ -17,6 +17,17 @@ def main():
         for run in sorted(scale_dir.glob("*/outputs/runs/*")):
             if not (run / "best.pt").exists() or not (run / "done.json").exists():
                 continue
+            # test NLL: use the Kaggle result if the kernel produced one, otherwise compute it here
+            # (the second-account dataset lacked pieces_test.pkl, so its kernels' NLL step failed)
+            kaggle_nll = run.parent.parent / "nll" / f"{run.name}.json"
+            local_nll = OUT / f"nll_{scale}" / f"{run.name}.json"
+            if not kaggle_nll.exists() and not local_nll.exists():
+                print(f">> nll {scale}/{run.name}", flush=True)
+                with open(OUT / "logs" / f"{scale}_{run.name}_nll.log", "w") as f:
+                    r = subprocess.run([sys.executable, "scripts/eval_nll.py", "--run", run.name,
+                                        "--runs_dir", str(run.parent), "--out", str(OUT / f"nll_{scale}")],
+                                       cwd=ROOT, stdout=f, stderr=subprocess.STDOUT)
+                print("   exit", r.returncode, flush=True)
             dst = OUT / f"eval_{scale}" / run.name
             if (dst / "pieces.csv").exists():
                 continue

@@ -1,0 +1,149 @@
+﻿[2026-12-07 03:45:21] local watchdog started (checks every 10 minutes; Ctrl+C to stop)
+[2026-12-07 03:45:38] ok: driver running, 82 work items left. TRAINING=transformer_lookaheadaux_s1 9200/20000 last_write=03:45
+[2026-12-07 03:55:56] ok: driver running, 82 work items left. TRAINING=transformer_lookaheadaux_s1 11400/20000 last_write=03:54
+[2026-12-07 04:06:14] ok: driver running, 82 work items left. TRAINING=transformer_lookaheadaux_s1 13800/20000 last_write=04:05
+[2026-12-07 04:16:31] ok: driver running, 82 work items left. TRAINING=transformer_lookaheadaux_s1 16000/20000 last_write=04:15
+[2026-12-07 04:26:48] ok: driver running, 82 work items left. TRAINING=transformer_lookaheadaux_s1 18400/20000 last_write=04:26
+[2026-12-07 04:37:06] ok: driver running, 82 work items left. EVAL_RUNNING=scripts/eval_nll.py --run transformer_lookaheadaux_s1
+[2026-12-07 04:47:24] ok: driver running, 82 work items left. EVAL_RUNNING=scripts/run_eval.py --run transformer_lookaheadaux_s1
+[2026-12-07 04:57:40] ok: driver running, 81 work items left. TRAINING=transformer_lookaheadaux_s2 600/20000 last_write=04:56
+[2026-12-07 05:07:56] ok: driver running, 81 work items left. TRAINING=transformer_lookaheadaux_s2 3000/20000 last_write=05:07
+[2026-12-07 05:18:12] ok: driver running, 81 work items left. TRAINING=transformer_lookaheadaux_s2 5200/20000 last_write=05:17
+[2026-12-07 05:28:29] ok: driver running, 81 work items left. TRAINING=transformer_lookaheadaux_s2 7600/20000 last_write=05:28
+[2026-12-07 05:38:46] ok: driver running, 81 work items left. TRAINING=transformer_lookaheadaux_s2 9800/20000 last_write=05:37
+[2026-12-07 05:49:05] ok: driver running, 81 work items left. TRAINING=transformer_lookaheadaux_s2 12200/20000 last_write=05:48
+[2026-12-07 05:59:24] ok: driver running, 81 work items left. TRAINING=transformer_lookaheadaux_s2 14400/20000 last_write=05:58
+[2026-12-07 06:09:40] ok: driver running, 81 work items left. TRAINING=transformer_lookaheadaux_s2 16800/20000 last_write=06:09
+[2026-12-07 06:20:01] ok: driver running, 81 work items left. TRAINING=transformer_lookaheadaux_s2 19000/20000 last_write=06:18
+[2026-12-07 06:30:21] ok: driver running, 81 work items left. EVAL_RUNNING=scripts/run_eval.py --run transformer_lookaheadaux_s2
+[2026-12-07 06:40:39] ok: driver running, 81 work items left. EVAL_RUNNING=scripts/run_eval.py --run transformer_lookaheadaux_s2
+[2026-12-07 06:50:56] ok: driver running, 80 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 07:01:13] ok: driver running, 79 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 07:11:30] ok: driver running, 79 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 07:21:48] ok: driver running, 78 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 07:32:04] ok: driver running, 77 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 07:42:25] ok: driver running, 76 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 07:52:42] ok: driver running, 76 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 08:02:59] ok: driver running, 75 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 08:13:14] ok: driver running, 74 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 08:23:29] ok: driver running, 73 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 08:33:47] ok: driver running, 73 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 08:44:07] ok: driver running, 72 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 08:54:27] ok: driver running, 71 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 09:04:48] ok: driver running, 70 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 09:15:06] ok: driver running, 69 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 09:25:29] ok: driver running, 67 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 09:35:49] ok: driver running, 66 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 09:46:11] ok: driver running, 65 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 09:56:31] ok: driver running, 63 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 10:06:50] ok: driver running, 62 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 10:17:08] ok: driver running, 61 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 10:27:26] ok: driver running, 60 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 10:37:45] ok: driver running, 59 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 10:48:04] ok: driver running, 58 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 10:58:22] ok: driver running, 57 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 11:08:41] ok: driver running, 56 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 11:18:58] ok: driver running, 55 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 11:29:21] ok: driver running, 54 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 11:39:42] ok: driver running, 53 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 11:50:00] ok: driver running, 52 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 12:00:20] ok: driver running, 52 work items left. EVAL_RUNNING=scripts\eval_kaggle.py
+[2026-12-07 12:10:40] ok: driver running, 50 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_static_s1 --cases cases_h64.pkl --sets real --out outputs/eval_h64
+[2026-12-07 12:21:00] ok: driver running, 49 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_static_s2 --cases cases_h64.pkl --sets real --out outputs/eval_h64
+[2026-12-07 12:31:20] ok: driver running, 47 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_section_s1 --cases cases_h64.pkl --sets real --out outputs/eval_h64
+[2026-12-07 12:41:37] ok: driver running, 46 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_section_s2 --cases cases_h64.pkl --sets real --out outputs/eval_h64
+[2026-12-07 12:51:54] ok: driver running, 44 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_lookahead_s1 --cases cases_h64.pkl --sets real --out outputs/eval_h64
+[2026-12-07 13:02:13] ok: driver running, 42 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_btc_s0 --cases cases_h64.pkl --sets real --out outputs/eval_h64
+[2026-12-07 13:12:33] ok: driver running, 41 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_btc_s1 --cases cases_h64.pkl --sets real --out outputs/eval_h64
+[2026-12-07 13:22:52] ok: driver running, 39 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_lookaheadaux_s0 --cases cases_h64.pkl --sets real --out outputs/eval_h64
+[2026-12-07 13:33:09] ok: driver running, 38 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_lookaheadaux_s1 --cases cases_h64.pkl --sets real --out outputs/eval_h64
+[2026-12-07 13:43:28] ok: driver running, 37 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_lookaheadaux_s2 --cases cases_h64.pkl --sets real --out outputs/eval_h64
+[2026-12-07 13:53:46] ok: driver running, 34 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_static_s2 --cases cases_pop909.pkl --sets real --out outputs/eval_pop909
+[2026-12-07 14:04:06] ok: driver running, 31 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_section_s2 --cases cases_pop909.pkl --sets real --out outputs/eval_pop909
+[2026-12-07 14:14:27] ok: driver running, 28 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_lookahead_s2 --cases cases_pop909.pkl --sets real --out outputs/eval_pop909
+[2026-12-07 14:24:44] ok: driver running, 26 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_btc_s1 --cases cases_pop909.pkl --sets real --out outputs/eval_pop909
+[2026-12-07 14:35:03] ok: driver running, 23 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_lookaheadaux_s1 --cases cases_pop909.pkl --sets real --out outputs/eval_pop909
+[2026-12-07 14:45:22] ok: driver running, 20 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_static_s1 --cases cases_seg_fine.pkl --sets real --out outputs/eval_seg_fine
+[2026-12-07 14:55:38] ok: driver running, 18 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_section_s0 --cases cases_seg_fine.pkl --sets real --out outputs/eval_seg_fine
+[2026-12-07 15:05:58] ok: driver running, 15 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_lookahead_s0 --cases cases_seg_fine.pkl --sets real --out outputs/eval_seg_fine
+[2026-12-07 15:16:18] ok: driver running, 12 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_static_s0 --cases cases_seg_coarse.pkl --sets real --out outputs/eval_seg_coarse
+[2026-12-07 15:26:35] ok: driver running, 9 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_section_s0 --cases cases_seg_coarse.pkl --sets real --out outputs/eval_seg_coarse
+[2026-12-07 15:36:53] ok: driver running, 6 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_lookahead_s0 --cases cases_seg_coarse.pkl --sets real --out outputs/eval_seg_coarse
+[2026-12-07 15:47:10] ok: driver running, 3 work items left. 
+[2026-12-07 15:57:27] ok: driver running, 3 work items left. 
+[2026-12-07 16:07:44] ok: driver running, 3 work items left. 
+[2026-12-07 16:18:02] ok: driver running, 3 work items left. 
+[2026-12-07 16:28:17] ok: driver running, 3 work items left. 
+[2026-12-07 16:38:32] ok: driver running, 3 work items left. 
+[2026-12-07 16:48:48] ok: driver running, 3 work items left. 
+[2026-12-07 16:59:05] ok: driver running, 3 work items left. 
+[2026-12-07 17:09:24] ok: driver running, 3 work items left. 
+[2026-12-07 17:19:43] ok: driver running, 3 work items left. 
+[2026-12-07 17:30:03] ok: driver running, 3 work items left. 
+[2026-12-07 17:40:19] ok: driver running, 3 work items left. 
+[2026-12-07 17:50:35] ok: driver running, 3 work items left. 
+[2026-12-07 18:00:54] ok: driver running, 3 work items left. 
+[2026-12-07 18:11:12] ok: driver running, 3 work items left. 
+[2026-12-07 18:21:28] ok: driver running, 3 work items left. 
+[2026-12-07 18:31:46] ok: driver running, 3 work items left. 
+[2026-12-07 18:42:03] ok: driver running, 3 work items left. 
+[2026-12-07 18:52:21] ok: driver running, 3 work items left. EVAL_RUNNING=scripts\eval_nll.py --run transformer_static_s0 --runs_dir outputs/runs_large --out outputs/nll_large
+[2026-12-07 19:02:41] ok: driver running, 3 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_static_s0 --runs_dir outputs/runs_large --out outputs/eval_large
+[2026-12-07 19:13:03] ok: driver running, 3 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_static_s0 --runs_dir outputs/runs_large --out outputs/eval_large
+[2026-12-07 19:23:22] ok: driver running, 3 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_static_s0 --runs_dir outputs/runs_large --out outputs/eval_large
+[2026-12-07 19:33:39] ok: driver running, 2 work items left. 
+[2026-12-07 19:43:57] ok: driver running, 2 work items left. 
+[2026-12-07 19:54:15] ok: driver running, 2 work items left. 
+[2026-12-07 20:04:35] ok: driver running, 2 work items left. 
+[2026-12-07 20:14:52] ok: driver running, 2 work items left. 
+[2026-12-07 20:25:09] ok: driver running, 2 work items left. 
+[2026-12-07 20:35:29] ok: driver running, 2 work items left. 
+[2026-12-07 20:45:45] ok: driver running, 2 work items left. 
+[2026-12-07 20:56:04] ok: driver running, 2 work items left. 
+[2026-12-07 21:06:20] ok: driver running, 2 work items left. 
+[2026-12-07 21:16:38] ok: driver running, 2 work items left. 
+[2026-12-07 21:26:54] ok: driver running, 2 work items left. 
+[2026-12-07 21:37:12] ok: driver running, 2 work items left. 
+[2026-12-07 21:47:28] ok: driver running, 2 work items left. 
+[2026-12-07 21:57:46] ok: driver running, 2 work items left. 
+[2026-12-07 22:08:04] ok: driver running, 2 work items left. 
+[2026-12-07 22:18:32] ok: driver running, 2 work items left. 
+[2026-12-07 22:29:01] ok: driver running, 2 work items left. 
+[2026-12-07 22:39:32] ok: driver running, 2 work items left. EVAL_RUNNING=scripts\eval_nll.py --run transformer_section_s0 --runs_dir outputs/runs_large --out outputs/nll_large
+[2026-12-07 22:50:06] ok: driver running, 2 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_section_s0 --runs_dir outputs/runs_large --out outputs/eval_large
+[2026-12-07 23:00:29] ok: driver running, 2 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_section_s0 --runs_dir outputs/runs_large --out outputs/eval_large
+[2026-12-07 23:11:04] ok: driver running, 2 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_section_s0 --runs_dir outputs/runs_large --out outputs/eval_large
+[2026-12-07 23:21:27] ok: driver running, 2 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_section_s0 --runs_dir outputs/runs_large --out outputs/eval_large
+[2026-12-07 23:31:56] ok: driver running, 2 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_section_s0 --runs_dir outputs/runs_large --out outputs/eval_large
+[2026-12-07 23:42:23] ok: driver running, 1 work items left. 
+[2026-12-07 23:52:43] ok: driver running, 1 work items left. 
+[2026-12-08 00:02:59] ok: driver running, 1 work items left. 
+[2026-12-08 00:13:18] ok: driver running, 1 work items left. 
+[2026-12-08 00:23:41] ok: driver running, 1 work items left. 
+[2026-12-08 00:34:03] WARNING: only 0 GB free on E: - checkpoints may fail. Free some space.
+[2026-12-08 00:34:03] ok: driver running, 1 work items left. EVAL_RUNNING=scripts\eval_nll.py --run transformer_lookahead_s0 --runs_dir outputs/runs_large --out outputs/nll_large
+[2026-12-08 00:44:27] WARNING: only 0 GB free on E: - checkpoints may fail. Free some space.
+[2026-12-08 00:44:27] ok: driver running, 1 work items left. EVAL_RUNNING=scripts\run_eval.py --run transformer_lookahead_s0 --runs_dir outputs/runs_large --out outputs/eval_large
+[2026-12-08 00:54:43] WARNING: only 1.14 GB free on E: - checkpoints may fail. Free some space.
+[2026-12-08 00:54:43] driver NOT running and 1 work items left -> restarting driver
+[2026-12-08 01:05:03] WARNING: only 1.14 GB free on E: - checkpoints may fail. Free some space.
+[2026-12-08 01:05:03] ok: driver running, 1 work items left. 
+[2026-12-08 01:15:25] WARNING: only 1.14 GB free on E: - checkpoints may fail. Free some space.
+[2026-12-08 01:15:25] ok: driver running, 1 work items left. 
+[2026-12-08 01:25:46] WARNING: only 0.92 GB free on E: - checkpoints may fail. Free some space.
+[2026-12-08 01:25:46] ok: driver running, 1 work items left. 
+[2026-12-08 01:36:04] ok: driver running, 1 work items left. 
+[2026-12-08 01:46:23] ok: driver running, 1 work items left. 
+[2026-12-08 01:56:41] ok: driver running, 1 work items left. 
+[2026-12-08 02:07:01] ok: driver running, 1 work items left. 
+[2026-12-08 02:17:22] ok: driver running, 1 work items left. 
+[2026-12-08 02:27:41] ok: driver running, 1 work items left. 
+[2026-12-08 02:38:00] ok: driver running, 1 work items left. 
+[2026-12-08 02:48:19] ok: driver running, 1 work items left. 
+[2026-12-08 02:58:38] ok: driver running, 1 work items left. 
+[2026-12-08 03:08:58] ok: driver running, 1 work items left. 
+[2026-12-08 03:19:17] ok: driver running, 1 work items left. 
+[2026-12-08 03:29:37] ok: driver running, 1 work items left. 
+[2026-12-08 03:39:56] ok: driver running, 1 work items left. EVAL_RUNNING=scripts/eval_nll.py --run transformer_lookahead_s0 --runs_dir outputs/runs_large --out outputs/nll_large
+[2026-12-08 03:50:20] ok: driver running, 11 work items left. EVAL_RUNNING=scripts/run_eval.py --run transformer_lookahead_s0 --runs_dir outputs/runs_large --out outputs/eval_large
+[2026-12-08 04:00:44] ok: driver running, 11 work items left. EVAL_RUNNING=scripts/run_eval.py --run transformer_lookahead_s0 --runs_dir outputs/runs_large --out outputs/eval_large

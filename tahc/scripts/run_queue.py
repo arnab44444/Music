@@ -25,10 +25,11 @@ def main():
     a = ap.parse_args()
     logs = ROOT / "outputs" / "logs"; logs.mkdir(parents=True, exist_ok=True)
     for job in a.jobs.split(","):
-        parts = job.split(":")  # arch:variant:seed[:aux]
+        parts = job.split(":")  # arch:variant:seed[:aux|:cfg]
         arch, variant, seed = parts[:3]
         use_aux = len(parts) > 3 and parts[3] == "aux"
-        name = f"{arch}_{variant}{'aux' if use_aux else ''}_s{seed}"
+        use_cfg = len(parts) > 3 and parts[3] == "cfg"
+        name = f"{arch}_{variant}{'aux' if use_aux else ''}{'cfg' if use_cfg else ''}_s{seed}"
         rd = ROOT / "outputs" / "runs" / name
         if not (rd / "done.json").exists():
             cmd = [PY, "scripts/train.py", "--arch", arch, "--variant", variant, "--seed", seed,
@@ -37,8 +38,10 @@ def main():
                 cmd += ["--lstm_hidden", "1060", "--lstm_layers", "3"]
             if use_aux:  # auxiliary transition loss, weight fixed a priori (not tuned)
                 cmd += ["--aux_weight", "0.1"]
+            if use_cfg:  # control dropout for classifier-free guidance, rate fixed a priori (not tuned)
+                cmd += ["--cond_drop", "0.1"]
             run(cmd, logs / f"{name}.log")
-        if a.eval and (rd / "best.pt").exists():
+        if a.eval and (rd / "done.json").exists():  # never evaluate a crashed (unfinished) run
             if not (ROOT / "outputs" / "nll" / f"{name}.json").exists():
                 run([PY, "scripts/eval_nll.py", "--run", name], logs / f"{name}_nll.log")
             if not (ROOT / "outputs" / "eval" / name / "pieces.csv").exists():

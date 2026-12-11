@@ -91,3 +91,120 @@
 [12/06/2026 22:08:15] tahc-small-aux : Kernel push error: Maximum batch GPU session count of 2 reached.
 [12/06/2026 22:11:18] tahc-small-aux : Kernel push error: Maximum batch GPU session count of 2 reached.
 [12/06/2026 22:14:20] tahc-small-aux : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 22:17:24] tahc-small-aux : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 22:20:27] tahc-small-aux : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 22:23:30] tahc-small-aux : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 22:26:33] tahc-small-aux : Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/joytu4/tahc-small-aux
+[12/06/2026 22:26:33] done
+[12/06/2026 22:26:48] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 22:29:51] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 22:32:54] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 22:35:56] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 22:38:59] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 22:42:01] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 22:45:04] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 22:48:07] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 22:51:10] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 22:54:13] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 22:57:16] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:00:18] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:03:21] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:06:23] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:09:26] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:12:30] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:15:32] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:18:34] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:21:36] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:24:39] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:27:42] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:30:47] tahc-repl-tf : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:33:50] tahc-repl-tf : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:36:52] tahc-repl-tf : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:39:54] tahc-repl-tf : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:42:57] done
+[12/06/2026 23:44:25] NOTE: tahc-repl-lstm v1 was CANCEL_ACKNOWLEDGED while queued (never ran); re-queued
+[12/06/2026 23:44:30] tahc-repl-lstm : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:47:54] tahc-repl-lstm : Kernel version 1 successfully pushed. (marker: v1 is RUNNING since 23:43; must not be re-pushed)
+[12/06/2026 23:47:54] NOTE: tahc-repl-tf v1 CANCEL_ACKNOWLEDGED while queued; re-queued
+[12/06/2026 23:48:18] tahc-repl-tf : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:51:21] tahc-repl-tf : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/06/2026 23:54:25] tahc-repl-tf : Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/joytu4/tahc-repl-tf
+[12/06/2026 23:54:25] done
+[12/08/2026 03:46:59] ==== follow-up kernels ====
+[12/08/2026 03:47:03] tahc-large-section-s1 : Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/joytu4/tahc-large-section-s1
+[12/08/2026 03:47:07] tahc-large-lookahead-s1 : Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/joytu4/tahc-large-lookahead-s1
+[12/08/2026 03:47:16] tahc-repl-seeds,tahc-large-static-s1 : kaggle.exe : Invalid folder: kernel_tahc-repl-seeds,tahc-large-static-s1
+At E:\music\kaggle_stage\push_pending.ps1:11 char:14
++         $o = & $k kernels push -p "kernel_$slug" 2>&1 | Out-String
++              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Invalid folder:...large-static-s1:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+[12/08/2026 03:47:37] tahc-repl-seeds : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 03:55:38] tahc-repl-seeds : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 03:56:10] tahc-repl-seeds : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 03:56:54] kernel_arnab_tahc-large-static-s1 : Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/arnabbiswas4444/tahc-large-static-s1
+[12/08/2026 03:56:58] kernel_arnab_tahc-large-section-s2 : Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/arnabbiswas4444/tahc-large-section-s2
+[12/08/2026 03:57:00] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 03:59:13] tahc-repl-seeds : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 04:00:03] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 04:00:06] STOP tahc-large-section-s1 : Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/joytu4/tahc-large-section-s1
+[12/08/2026 04:00:11] STOP tahc-large-lookahead-s1 : Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/joytu4/tahc-large-lookahead-s1
+[12/08/2026 04:00:39] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 04:02:15] tahc-repl-seeds : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 04:03:42] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 04:05:19] tahc-repl-seeds : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 04:06:44] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 04:08:22] tahc-repl-seeds : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 04:08:45] DELETED joytu4/tahc-large-section-s1 (version-1 GPU session could not finish in the remaining quota; run moved to arnabbiswas4444)
+[12/08/2026 04:08:48] DELETED joytu4/tahc-large-lookahead-s1 (version-1 GPU session could not finish in the remaining quota; run moved to arnabbiswas4444)
+[12/08/2026 04:08:58] tahc-repl-seeds : Kernel version 1 successfully pushed.  (manual push after freeing slots)
+[12/08/2026 04:11:34] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 04:22:02] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 04:32:29] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 04:42:55] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 04:53:19] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 05:03:46] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 05:14:12] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 05:24:40] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 05:35:04] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 05:45:33] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 05:56:06] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 06:06:37] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 06:17:05] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 06:27:30] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 06:37:56] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 06:48:36] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 06:58:57] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 07:09:20] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 07:19:42] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 07:30:08] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 07:40:33] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 07:50:55] kernel_arnab_tahc-large-lookahead-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 08:02:58] kernel_arnab_tahc-large-lookahead-s2 : Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/arnabbiswas4444/tahc-large-lookahead-s2
+[12/08/2026 08:03:01] kernel_arnab_tahc-large-section-s1 : Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/arnabbiswas4444/tahc-large-section-s1
+[12/08/2026 08:03:04] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 08:13:28] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 08:23:53] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 08:34:16] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 08:44:41] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 08:55:05] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 09:05:30] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 09:15:56] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 09:26:24] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 09:36:51] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 09:47:16] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 09:57:40] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 10:08:08] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 10:18:32] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 10:28:56] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 10:39:21] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 10:49:45] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 11:00:10] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 11:10:38] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 11:21:03] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 11:31:29] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 11:41:53] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 11:52:15] kernel_arnab_tahc-large-lookahead-s1 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 12:03:26] kernel_arnab_tahc-large-lookahead-s1 : Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/arnabbiswas4444/tahc-large-lookahead-s1
+[12/08/2026 12:03:28] kernel_arnab_tahc-large-static-s2 : Kernel push error: Maximum batch GPU session count of 2 reached.
+[12/08/2026 12:14:46] kernel_arnab_tahc-large-static-s2 : Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/arnabbiswas4444/tahc-large-static-s2

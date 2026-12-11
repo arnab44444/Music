@@ -1,0 +1,29 @@
+transformer_btc_s1 real: 256 cases in 246s
+transformer_btc_s1 swap: 256 cases in 220s
+transformer_btc_s1 contrast: 256 cases in 144s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            2539.750  3413.238  3298.965
+grammar_errors         0.004     1.242     0.078
+note_events          964.340  1314.395  1283.258
+early_eos              0.000     0.000     0.000
+forced_bar             0.000     0.078     0.043
+tokens_in_bar          0.148     0.301     0.184
+eos_suppressed         0.043     0.105     0.316
+den_acc                0.179     0.365     0.300
+den_acc1               0.460     0.732     0.631
+poly_acc1              0.857     0.790     0.732
+poly_acc               0.486     0.376     0.346
+reg_acc1               0.720     0.655     0.586
+reg_acc                0.430     0.307     0.269
+inst_f1                0.990     0.954     0.902
+inst_forbidden         0.014     0.079     0.238
+empty_bar_ratio        0.004     0.002     0.008
+pc_entropy             2.144     2.298     2.411
+scale_consistency      0.983     0.975     0.968
+bar_pc_entropy         1.571     1.658     1.596
+bar_pitch_range       28.293    32.193    30.927
+mean_ioi               2.252     2.222     2.204
+mean_dur               3.618     3.884     3.780
+groove_consistency     0.976     0.962     0.944

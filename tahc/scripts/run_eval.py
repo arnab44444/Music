@@ -53,6 +53,8 @@ def main():
     ap.add_argument("--cases", default="cases.pkl", help="case file in --data (e.g. cases_h64.pkl)")
     ap.add_argument("--counterfactual_next", action="store_true",
                     help="lookahead models: replace next-section controls by the current ones")
+    ap.add_argument("--cfg_w", type=float, default=0.0,
+                    help="classifier-free guidance weight (0 = off; only for --cond_drop models)")
     a = ap.parse_args()
     binning = Binning.load(f"{a.data}/bins.json")
     centres = get_centres(a.data, binning)
@@ -64,6 +66,8 @@ def main():
         name += f"_T{a.temperature}_p{a.top_p}"
     if a.counterfactual_next:
         name += "_cfnext"
+    if a.cfg_w:
+        name += f"_w{a.cfg_w:g}"
     out = Path(a.out) / name
     out.mkdir(parents=True, exist_ok=True)
     rows, trans = [], []
@@ -89,7 +93,8 @@ def main():
                     for pc in pcs:  # metrics are still computed against the true plan
                         pc.plan["next"] = {k: v.copy() for k, v in pc.plan["cur"].items()}
                 bodies, info = generate(model, variant, pcs, ctx=ck["cfg"]["max_len"], seed=a.gen_seed * 100003 + s,
-                                        temperature=a.temperature, top_p=a.top_p)
+                                        temperature=a.temperature, top_p=a.top_p,
+                                        cfg_w=a.cfg_w if a.cfg_w else None)
                 for j, (c, body, inf) in enumerate(zip(chunk, bodies, info)):
                     i = s + j
                     notes, nb, st = decode(body)
