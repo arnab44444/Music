@@ -1,0 +1,193 @@
+[2026-12-13 13:12:11] nll transformer_gated1_s0
+{"all": 0.4865, "since_0": 0.5714, "since_1": 0.5433, "since_2": 0.5093, "since_3": 0.4905, "until_1": 0.5222, "until_2": 0.4951, "until_3": 0.4889, "interior": 0.4359, "type_Bar": 0.2752, "type_Fam": 0.4197, "type_Pos": 0.3221, "type_Pitch": 0.6982, "type_DPitch": 0.2621, "type_Dur": 0.5444, "type_EOS": 1.013}
+[2026-12-13 13:17:20] eval transformer_gated1_s0
+transformer_gated1_s0 real: 256 cases in 406s
+transformer_gated1_s0 swap: 256 cases in 304s
+transformer_gated1_s0 contrast: 256 cases in 276s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3125.852  3642.566  3437.945
+grammar_errors         0.012     0.008     0.141
+note_events         1190.059  1371.805  1293.750
+early_eos              0.000     0.000     0.000
+forced_bar             0.004     0.008     0.004
+tokens_in_bar         95.934   108.059    84.840
+eos_suppressed         0.000     0.000     0.000
+den_acc                0.204     0.472     0.431
+den_acc1               0.544     0.835     0.785
+poly_acc1              0.909     0.870     0.837
+poly_acc               0.552     0.449     0.459
+reg_acc1               0.842     0.771     0.725
+reg_acc                0.512     0.384     0.367
+inst_f1                0.989     0.963     0.917
+inst_forbidden         0.010     0.074     0.209
+empty_bar_ratio        0.004     0.002     0.004
+pc_entropy             2.415     2.540     2.593
+scale_consistency      0.975     0.969     0.969
+bar_pc_entropy         1.697     1.705     1.657
+bar_pitch_range       28.630    32.565    31.142
+mean_ioi               1.956     1.995     2.051
+mean_dur               2.944     3.438     3.482
+groove_consistency     0.954     0.949     0.933
+[2026-12-13 13:33:50] nll transformer_gated1_s1
+{"all": 0.4871, "since_0": 0.5721, "since_1": 0.5444, "since_2": 0.5101, "since_3": 0.4917, "until_1": 0.5229, "until_2": 0.4958, "until_3": 0.4894, "interior": 0.4359, "type_Bar": 0.2721, "type_Fam": 0.4176, "type_Pos": 0.3214, "type_Pitch": 0.7038, "type_DPitch": 0.2603, "type_Dur": 0.5426, "type_EOS": 0.9896}
+[2026-12-13 13:38:55] eval transformer_gated1_s1
+transformer_gated1_s1 real: 256 cases in 388s
+transformer_gated1_s1 swap: 256 cases in 311s
+transformer_gated1_s1 contrast: 256 cases in 289s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3254.926  3664.684  3490.320
+grammar_errors         0.000     0.000     0.008
+note_events         1240.566  1381.879  1314.246
+early_eos              0.000     0.000     0.000
+forced_bar             0.004     0.004     0.020
+tokens_in_bar         87.500    93.449    84.875
+eos_suppressed         0.000     0.000     0.000
+den_acc                0.221     0.421     0.378
+den_acc1               0.599     0.859     0.767
+poly_acc1              0.904     0.880     0.821
+poly_acc               0.531     0.476     0.429
+reg_acc1               0.823     0.785     0.729
+reg_acc                0.483     0.414     0.384
+inst_f1                0.982     0.961     0.914
+inst_forbidden         0.035     0.100     0.237
+empty_bar_ratio        0.005     0.002     0.004
+pc_entropy             2.439     2.525     2.596
+scale_consistency      0.973     0.972     0.971
+bar_pc_entropy         1.693     1.730     1.665
+bar_pitch_range       29.420    34.408    33.726
+mean_ioi               1.907     2.129     2.047
+mean_dur               2.692     3.538     3.409
+groove_consistency     0.933     0.933     0.916
+[2026-12-13 13:55:27] nll transformer_gated1_s2
+{"all": 0.4855, "since_0": 0.5703, "since_1": 0.5423, "since_2": 0.5078, "since_3": 0.49, "until_1": 0.5212, "until_2": 0.494, "until_3": 0.4877, "interior": 0.4349, "type_Bar": 0.264, "type_Fam": 0.4143, "type_Pos": 0.3236, "type_Pitch": 0.6949, "type_DPitch": 0.2615, "type_Dur": 0.5442, "type_EOS": 1.0454}
+[2026-12-13 14:00:31] eval transformer_gated1_s2
+transformer_gated1_s2 real: 256 cases in 420s
+transformer_gated1_s2 swap: 256 cases in 327s
+transformer_gated1_s2 contrast: 256 cases in 250s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3129.289  3592.633  3469.098
+grammar_errors         0.039     0.000     0.211
+note_events         1182.691  1332.965  1304.090
+early_eos              0.000     0.000     0.000
+forced_bar             0.000     0.000     0.000
+tokens_in_bar         80.609    87.387    76.137
+eos_suppressed         0.000     0.000     0.004
+den_acc                0.230     0.433     0.399
+den_acc1               0.539     0.832     0.749
+poly_acc1              0.909     0.876     0.830
+poly_acc               0.535     0.442     0.431
+reg_acc1               0.848     0.770     0.728
+reg_acc                0.503     0.385     0.379
+inst_f1                0.987     0.968     0.918
+inst_forbidden         0.021     0.087     0.236
+empty_bar_ratio        0.004     0.002     0.005
+pc_entropy             2.443     2.514     2.617
+scale_consistency      0.979     0.976     0.972
+bar_pc_entropy         1.735     1.730     1.711
+bar_pitch_range       30.069    33.383    32.102
+mean_ioi               1.882     1.972     1.992
+mean_dur               2.757     3.384     3.375
+groove_consistency     0.953     0.943     0.928
+[2026-12-13 14:17:12] nll transformer_gated4_s0
+{"all": 0.4859, "since_0": 0.5712, "since_1": 0.5433, "since_2": 0.5083, "since_3": 0.4902, "until_1": 0.5212, "until_2": 0.4926, "until_3": 0.4885, "interior": 0.4354, "type_Bar": 0.2779, "type_Fam": 0.41, "type_Pos": 0.3224, "type_Pitch": 0.6977, "type_DPitch": 0.2614, "type_Dur": 0.5439, "type_EOS": 1.1206}
+[2026-12-13 14:22:15] eval transformer_gated4_s0
+transformer_gated4_s0 real: 256 cases in 398s
+transformer_gated4_s0 swap: 256 cases in 336s
+transformer_gated4_s0 contrast: 256 cases in 237s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3302.574  3767.336  3579.145
+grammar_errors         0.000     0.012     0.000
+note_events         1269.664  1438.941  1367.008
+early_eos              0.000     0.000     0.000
+forced_bar             0.000     0.008     0.000
+tokens_in_bar         89.527    93.418    80.332
+eos_suppressed         0.000     0.027     0.062
+den_acc                0.225     0.418     0.391
+den_acc1               0.555     0.820     0.744
+poly_acc1              0.906     0.867     0.813
+poly_acc               0.530     0.478     0.419
+reg_acc1               0.863     0.767     0.716
+reg_acc                0.547     0.387     0.359
+inst_f1                0.990     0.959     0.908
+inst_forbidden         0.011     0.091     0.226
+empty_bar_ratio        0.007     0.003     0.006
+pc_entropy             2.404     2.522     2.597
+scale_consistency      0.969     0.970     0.969
+bar_pc_entropy         1.685     1.711     1.634
+bar_pitch_range       29.054    32.634    31.923
+mean_ioi               1.779     2.009     1.976
+mean_dur               2.687     3.510     3.459
+groove_consistency     0.955     0.952     0.935
+[2026-12-13 14:38:30] nll transformer_gated4_s1
+{"all": 0.4855, "since_0": 0.5705, "since_1": 0.5433, "since_2": 0.508, "since_3": 0.4903, "until_1": 0.5206, "until_2": 0.4924, "until_3": 0.4882, "interior": 0.4348, "type_Bar": 0.2675, "type_Fam": 0.4087, "type_Pos": 0.3212, "type_Pitch": 0.7, "type_DPitch": 0.2599, "type_Dur": 0.5427, "type_EOS": 0.9502}
+[2026-12-13 14:43:33] eval transformer_gated4_s1
+transformer_gated4_s1 real: 256 cases in 339s
+transformer_gated4_s1 swap: 256 cases in 264s
+transformer_gated4_s1 contrast: 256 cases in 260s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3163.359  3586.742  3385.699
+grammar_errors         0.074     0.000     0.000
+note_events         1209.305  1348.867  1265.262
+early_eos              0.000     0.000     0.000
+forced_bar             0.008     0.000     0.000
+tokens_in_bar         88.508    95.426    73.855
+eos_suppressed         0.004     0.023     0.039
+den_acc                0.238     0.478     0.398
+den_acc1               0.573     0.862     0.787
+poly_acc1              0.891     0.847     0.795
+poly_acc               0.551     0.454     0.418
+reg_acc1               0.841     0.762     0.729
+reg_acc                0.503     0.396     0.385
+inst_f1                0.987     0.958     0.902
+inst_forbidden         0.014     0.115     0.271
+empty_bar_ratio        0.006     0.002     0.005
+pc_entropy             2.401     2.520     2.549
+scale_consistency      0.975     0.973     0.975
+bar_pc_entropy         1.675     1.798     1.669
+bar_pitch_range       29.834    34.478    33.488
+mean_ioi               1.971     2.217     2.208
+mean_dur               2.881     3.709     3.593
+groove_consistency     0.937     0.935     0.920
+[2026-12-13 14:58:00] nll transformer_gated4_s2
+{"all": 0.4855, "since_0": 0.57, "since_1": 0.5424, "since_2": 0.5075, "since_3": 0.4902, "until_1": 0.5206, "until_2": 0.4923, "until_3": 0.488, "interior": 0.4354, "type_Bar": 0.2688, "type_Fam": 0.4085, "type_Pos": 0.3249, "type_Pitch": 0.6946, "type_DPitch": 0.2614, "type_Dur": 0.5442, "type_EOS": 0.9299}
+[2026-12-13 15:03:03] eval transformer_gated4_s2
+transformer_gated4_s2 real: 256 cases in 418s
+transformer_gated4_s2 swap: 256 cases in 281s
+transformer_gated4_s2 contrast: 256 cases in 227s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3260.480  3670.676  3475.809
+grammar_errors         0.000     0.004     0.000
+note_events         1252.113  1376.895  1306.793
+early_eos              0.000     0.000     0.000
+forced_bar             0.000     0.004     0.000
+tokens_in_bar         84.297    81.785    70.281
+eos_suppressed         0.000     0.008     0.012
+den_acc                0.240     0.451     0.389
+den_acc1               0.574     0.836     0.774
+poly_acc1              0.897     0.847     0.793
+poly_acc               0.526     0.453     0.417
+reg_acc1               0.825     0.744     0.703
+reg_acc                0.519     0.396     0.366
+inst_f1                0.992     0.961     0.919
+inst_forbidden         0.016     0.089     0.229
+empty_bar_ratio        0.004     0.001     0.005
+pc_entropy             2.405     2.486     2.572
+scale_consistency      0.979     0.982     0.976
+bar_pc_entropy         1.715     1.766     1.724
+bar_pitch_range       29.156    33.929    32.957
+mean_ioi               1.835     2.024     2.017
+mean_dur               2.725     3.426     3.415
+groove_consistency     0.950     0.945     0.929
+[2026-12-13 15:18:33] GATED QUEUE DONE

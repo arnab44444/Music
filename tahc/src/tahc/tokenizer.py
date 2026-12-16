@@ -21,6 +21,9 @@ Follow-up variants (added after the main study; see docs/research_design.md):
     gated    : lookahead block, but the next-section controls are revealed only when the change
                is at most GATE bars away; otherwise the N block repeats the current controls and
                BTC is BTC_{GATE+1} (read: "more than GATE bars").
+    gated1 / gated4 (revision): gated with a reveal window of 1 / 4 bars.
+    btcend (revision): C block + N block + BTC, where the N block repeats the current controls except in
+               the last section (END block); i.e. timing and a last-section flag, no next-section content.
     fullplan : per-bar block = C block + BTC; the header lists the remaining plan from the
                section of the window's first bar: FP_K entries (N_Inst N_Den N_Poly N_Reg
                BTC_len), padded with END entries (FIGARO-like whole-plan visibility).
@@ -36,6 +39,9 @@ DUR_BINS = np.array([1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16, 20, 24, 28, 32, 40,
 TEMPO_BINS = np.geomspace(40, 240, 24)
 VARIANTS = ("static", "section", "lookahead", "btc", "gated", "fullplan")
 GATE = 2   # gated: reveal next-section controls at most GATE bars before the change (fixed a priori)
+# revision variants (docs/research_design.md, 2026-12-13): gate-width sensitivity and the END-flag ablation
+GATED = {"gated": GATE, "gated1": 1, "gated4": 4}
+REVISION_VARIANTS = ("gated1", "gated4", "btcend")
 FP_K = 8   # fullplan: number of plan entries in the header
 
 
@@ -137,14 +143,23 @@ def bar_control_tokens(variant: str, plan: dict, b: int):
     elif variant in ("btc", "fullplan"):  # btc ablation: boundary timing only, no next controls
         ids += [VOCAB.stoi[f"BTC_{int(plan['btc'][b])}"]]
         msk += [0]
-    elif variant == "gated":
-        if plan["btc"][b] <= GATE:  # change is near: identical to the lookahead block
+    elif variant in GATED:
+        gate = GATED[variant]
+        if plan["btc"][b] <= gate:  # change is near: identical to the lookahead block
             nx = plan["next"]
             i2, m2 = control_block("N", nx["inst"][b], nx["den"][b], nx["poly"][b], nx["reg"][b])
             ids += i2 + [VOCAB.stoi[f"BTC_{int(plan['btc'][b])}"]]
-        else:  # change is far: next controls hidden (repeat current), BTC means "> GATE"
+        else:  # change is far: next controls hidden (repeat current), BTC means "> gate"
             i2, m2 = control_block("N", cur["inst"][b], cur["den"][b], cur["poly"][b], cur["reg"][b])
-            ids += i2 + [VOCAB.stoi[f"BTC_{GATE + 1}"]]
+            ids += i2 + [VOCAB.stoi[f"BTC_{gate + 1}"]]
+        msk += m2 + [0]
+    elif variant == "btcend":  # revision R1: timing + last-section flag, never the next section's content
+        nx = plan["next"]
+        if nx["den"][b] < 0:  # last section: END block, exactly as in lookahead
+            i2, m2 = control_block("N", 0, -1, -1, -1)
+        else:  # not the last section: N block repeats the current controls (no information)
+            i2, m2 = control_block("N", cur["inst"][b], cur["den"][b], cur["poly"][b], cur["reg"][b])
+        ids += i2 + [VOCAB.stoi[f"BTC_{int(plan['btc'][b])}"]]
         msk += m2 + [0]
     return ids, msk
 
@@ -180,7 +195,8 @@ def header_tokens(variant: str, tempo_tok: int, glob: dict | None, plan: dict | 
 
 
 def header_len(variant: str) -> int:
-    return {"static": 6, "section": 6, "lookahead": 11, "btc": 7, "gated": 11, "fullplan": 2 + 5 * FP_K}[variant]
+    return {"static": 6, "section": 6, "lookahead": 11, "btc": 7, "gated": 11, "fullplan": 2 + 5 * FP_K,
+            "gated1": 11, "gated4": 11, "btcend": 11}[variant]
 
 
 def encode_music(notes: np.ndarray, n_bars: int, variant: str, plan: dict | None):

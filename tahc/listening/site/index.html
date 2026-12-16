@@ -3,16 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>Music listening study</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <span id="title">Music listening study</span>
-  <button id="lang" type="button">বাংলা</button>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <span class="logo" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 18V5l12-2v13a3 3 0 1 1-2-2.8V7.3L11 8.6V18a3 3 0 1 1-2-2.8z"/></svg></span>
+      <span id="title">Music listening study</span>
+    </div>
+    <nav class="steps" id="steps"></nav>
+    <button id="lang" class="lang" type="button">বাংলা</button>
+  </div>
+  <div class="bar"><i id="bar"></i></div>
 </header>
-<div id="progress"><div id="bar"></div></div>
 <main id="app"></main>
+<footer class="actions"><div class="actions-inner"><div class="hint" id="hint"></div><div id="act"></div></div></footer>
 <script src="config.js"></script>
 <script src="manifest.js"></script>
 <script src="app.js"></script>

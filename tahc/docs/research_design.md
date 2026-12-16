@@ -189,6 +189,73 @@ parser from generator, honest reporting. Weaknesses / risks:
   outcome. Limitations stated in advance: MIDI rendered with one General-MIDI soundfont, family-
   level instruments and fixed velocity remove expressive detail for all systems including the
   real excerpt; FIGARO is disadvantaged on timbre detail it would otherwise produce.
+  2026-12-12 (still before any data): interface redesigned; players show an identical neutral
+  progress pattern for every clip, NOT the real waveform (a waveform would visually reveal the
+  Task-B answer and the silent half of catch trials). Sliders start unset (no default value).
+
+- 2026-12-13: REVISION EXPERIMENTS after an internal Q1-style review of the manuscript draft. Written
+  BEFORE any of the runs below was trained, generated or analysed. All are post hoc; R1 has pre-specified
+  directional hypotheses, everything else is reported as sensitivity / descriptive. Original results unchanged.
+  R1 `btcend` (reviewer M2: is C2's plan-length awareness due to the END marker rather than to the next
+     section's content?). Block = C block + N block + BTC (length 9, like C2/gated). The N block repeats the
+     current controls (as in `gated` when hidden) in every section except the last, where it is END x4 (as in
+     C2). So the model knows when the section changes and whether the current section is the last one, but
+     never what the next section contains. 25M Transformer, seeds 0-2, same budget. Evaluated on the main test
+     cases. Hypotheses (one-sided Wilcoxon on seed-averaged case values, Holm over the four):
+       HR1 btcend < btc, real eos_suppressed      HR2 btcend < btc, swap eos_suppressed
+       HR3 btcend < lookahead, real entry_early   HR4 btcend < lookahead, swap entry_early
+     The difference btcend - lookahead in eos_suppressed is reported with a 95% CI (no test).
+  R2 gate width (reviewer M5): `gated1`, `gated4` = `gated` with the reveal window 1 and 4 bars (BTC token
+     "more than G" = BTC_{G+1}); seeds 0-2; descriptive, compared with gated (G = 2) and lookahead.
+  R3 CFG robustness (M5): (a) validation grid w in {1, 1.5, 2, 3} for seeds 1 and 2 (generation only) to
+     check that w* does not depend on the seed; (b) test-case evaluation at w = 1.5 for seeds 0-2 as a
+     lower-cost operating point. Descriptive.
+  R4 FIGARO without chords (M6): same 91 unseen pieces, FIGARO's chord tokens removed from the description,
+     everything else as before. Descriptive (two-sided Wilcoxon, Holm over the same 24 comparisons).
+  R5 analyses of existing outputs: (a) mean differences with 95% bootstrap CIs and TOST equivalence tests for
+     the null claims, margins fixed now: +-0.03 for adherence/progress/sharpness metrics, +-0.01 nats for NLL
+     (seed-level, Welch); (b) transition results by attribute and by size of the target jump; (c) censoring-
+     aware lag: cumulative fraction of transitions realised (p >= .5 for two consecutive bars) by bar b+k,
+     k = -2..3; (d) sensitivity excluding cases whose title occurs in the training split; (e) how often
+     section-to-section density changes of 4 bins (like the contrast plans) occur in training data.
+  Training: local RTX 3060 (bf16) and Kaggle T4 (fp16); the hardware of every run is recorded.
+  R6 (added 2026-12-13 ~11:15, after R5(a) showed that the C2 - C1 sharpness CI on real plans,
+     [-0.057, 0.029], is wider than the +-0.03 margin, so equivalence was not shown; written BEFORE the runs
+     below were trained or evaluated): two extra training seeds (3, 4) for C1 `section` and C2 `lookahead`,
+     25M Transformer, same budget, trained on Kaggle T4 (fp16; seeds 0-2 were trained on the RTX 3060, bf16),
+     evaluated locally with the same decoding protocol as all other runs. Secondary: the R5(a) difference CIs
+     and TOST (same margins) are recomputed on 5-seed case averages and reported next to the 3-seed result;
+     the 3-seed confirmatory results are not replaced. Seeds 0-2 vs 3-4 are also compared to show whether the
+     hardware change shifts the metrics.
+  R7 (added 2026-12-13 ~13:30, before any R6 result and before these runs): hardware replicate. R2 compares
+     gated1/gated4 (Kaggle T4, fp16) with gated (RTX 3060, bf16) and R6 mixes the two GPUs within C1/C2. To
+     measure what the GPU / precision change alone does, seed 0 of `section`, `lookahead` and `gated` is
+     retrained on a Kaggle T4 (fp16) with the identical command, then evaluated locally like every other run.
+     Reported: T4 minus RTX 3060 difference per metric (same seed; training is not bit-deterministic, so this
+     bounds hardware + run-to-run noise together) next to the seed-to-seed SD of the 3060 runs. Descriptive.
+  R8 (added 2026-12-13 ~18:40, after R1/R2 results on the main test cases and BEFORE any generation on the
+     confirmation cases for these models): confirmation of R1 and R2 on `cases_confirm.pkl` (the fresh set of
+     the original confirmatory study; 256 cases per set). New evaluations: btc, btcend, gated1, gated4, seeds 0-2,
+     same decoding protocol; section / lookahead / gated confirmation outputs already exist. Directional
+     hypotheses, one-sided Wilcoxon on seed-averaged case values, Holm over the six:
+       HC1 btcend < btc, real eos_suppressed        HC2 btcend < btc, swap eos_suppressed
+       HC3 btcend < lookahead, real entry_early     HC4 btcend < lookahead, swap entry_early
+       HC5 gated1 < gated4, real entry_early        HC6 gated1 < gated4, real tr_pre
+     (HC5/HC6: wider gate -> more anticipation; gated1 and gated4 were both trained on Kaggle T4, so this pair is
+     hardware-matched.) Descriptive: all metrics for these models on the confirmation cases.
+  MANUSCRIPT REVISION (2026-12-16, on the author's request): paper/revision/REVISION_PLAN.md applied to
+     paper/tahc_ijmir.tex (backup: paper/revision/pre_revision_backup/). Source tables switched to the tie-fixed
+     versions (old ones in outputs/tables_pre_tiefix/); confirm_H1_H6.csv now produced by scripts/confirm_tests.py.
+     Revision outputs copied to outputs/revision/; revision scripts read from there (R2 and R3 restricted to seeds
+     0-2 after seeds 3-4 of C1/C2 were placed in the same folder). audit_numbers.py and audit_text_numbers.py
+     extended to the new rows, column and revision numbers: 0 table mismatches; unmatched text decimals are
+     hyperparameters, base-paper / replication values and the w grid only.
+  NUMERICAL FIX (2026-12-13, found while reproducing outputs/tables/figaro_unseen_tests.csv): paired case
+     differences of seed-averaged values can carry float noise (~1e-16) where the true difference is exactly 0;
+     the Wilcoxon test (zero_method "wilcox") then keeps such pairs, and the p-value depends on summation order
+     (stored vs. recomputed p differed by up to 0.011). Fix: differences are rounded to 12 decimals before the
+     test. Checked on all 266 tests of outputs/tables/paired_tests.csv: no Holm decision changes. The revision
+     scripts use the fix; analyze.py and the paper tables are regenerated with it and re-audited.
 
 ## 6. Statistics plan (frozen before the main runs)
 

@@ -1,0 +1,12 @@
+check gated/valid: identical (29859784 tokens)
+check gated/test: identical (34703091 tokens)
+check lookahead/valid: identical (29859784 tokens)
+btcend/valid: 29859784 tokens, 2614 pieces
+gated1/valid: 29859784 tokens, 2614 pieces
+gated4/valid: 29859784 tokens, 2614 pieces
+btcend/test: 34703091 tokens, 2941 pieces
+gated1/test: 34703091 tokens, 2941 pieces
+gated4/test: 34703091 tokens, 2941 pieces
+btcend/train: 245533922 tokens, 21639 pieces
+gated1/train: 245533922 tokens, 21639 pieces
+gated4/train: 245533922 tokens, 21639 pieces

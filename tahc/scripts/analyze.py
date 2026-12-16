@@ -142,7 +142,8 @@ def main():
             for mtr in primary:
                 if mtr not in ga:
                     continue
-                d = (ga[mtr] - gb[mtr]).dropna()
+                # round: float noise (~1e-16) must not break exact ties (docs/research_design.md, NUMERICAL FIX)
+                d = (ga[mtr] - gb[mtr]).dropna().round(12)
                 if len(d) < 10 or np.all(d == 0):
                     continue
                 st = wilcoxon(d.values, zero_method="wilcox")

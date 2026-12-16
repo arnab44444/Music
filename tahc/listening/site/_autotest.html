@@ -1,30 +1,30 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head><body>
-<header><span id="title"></span><button id="lang"></button></header><div id="progress"><div id="bar"></div></div><main id="app"></main>
+<header class="top"><div class="top-inner"><div class="brand"><span id="title"></span></div><nav class="steps" id="steps"></nav><button id="lang" class="lang"></button></div><div class="bar"><i id="bar"></i></div></header>
+<main id="app"></main><footer class="actions"><div class="actions-inner"><div class="hint" id="hint"></div><div id="act"></div></div></footer>
 <pre id="out"></pre>
 <script>
-localStorage.clear();
-// fake audio: "plays" instantly and fires ended; checks that the file exists via fetch
-window.missing=[];
-window.Audio=function(src){const a={src,currentTime:0,pause(){},play(){fetch(src,{method:'HEAD'}).then(r=>{if(!r.ok)missing.push(src)});setTimeout(()=>a.onended&&a.onended(),0);}};return a;};
+localStorage.clear(); window.missing=[];
+// fake audio: checks the file exists, then "ends" immediately
+window.Audio=function(src){const a={src,currentTime:0,pause(){},play(){fetch(src,{method:'HEAD'}).then(r=>{if(!r.ok)missing.push(src)});setTimeout(()=>a.onended&&a.onended(),0);return Promise.resolve();}};return a;};
 </script>
 <script src="config.js"></script><script src="manifest.js"></script><script src="app.js"></script>
 <script>
-const app=document.getElementById('app'); const log=[]; let n=0;
+const app=document.getElementById('app'); let n=0;
 function step(){
   if(++n>200){out('TOO MANY STEPS');return;}
-  const h=app.querySelector('h2'); const txt=h?h.textContent:app.textContent.slice(0,30);
-  const ag=app.querySelector('#ag'); if(ag&&!ag.checked){ag.checked=true;ag.onchange({target:ag});}
-  app.querySelectorAll('select').forEach(s=>{s.value='1';});
-  app.querySelectorAll('.player button').forEach(b=>b.click());
+  const h=app.querySelector('h1,h2'); const txt=h?h.textContent:'';
+  const ag=app.querySelector('#ag'); if(ag&&!ag.checked){ag.checked=true;ag.onchange();}
+  app.querySelectorAll('.opts').forEach(g=>g.querySelectorAll('.opt')[1].click());
+  app.querySelectorAll('.play').forEach(b=>b.click());
   setTimeout(()=>{
-    const rs=app.querySelectorAll('input[type=radio]'); if(rs.length){rs[Math.floor(Math.random()*5)].checked=true; app.querySelector('.choices').parentNode.onchange();}
-    app.querySelectorAll('input[type=range]').forEach(r=>{r.value=String(Math.floor(Math.random()*101));r.oninput();});
-    const btns=[...app.querySelectorAll(':scope > button')]; const b=btns[btns.length-1];
-    if(/Thank/.test(txt)){ out(JSON.stringify(JSON.parse(localStorage.getItem('tahc-listening-v1')),null,0)); return;}
-    if(!b||b.disabled){out('STUCK at '+txt+' warn='+(app.querySelector('.warn')||{}).textContent);return;}
+    const rs=[...app.querySelectorAll('.scale5 button')]; if(rs.length) rs[Math.floor(Math.random()*5)].click();
+    app.querySelectorAll('input[type=range]').forEach(r=>{r.value=String(Math.floor(Math.random()*101));r.dispatchEvent(new Event('input'));});
+    const b=document.getElementById('next');
+    if(/Thank/.test(txt)){ out(localStorage.getItem('tahc-listening-v1')); return;}
+    if(!b||b.disabled){out('STUCK at '+txt+' hint='+document.getElementById('hint').textContent);return;}
     b.click(); setTimeout(step,30);
-  },50);
+  },60);
 }
 function out(s){document.getElementById('out').textContent='RESULT '+s+' MISSING '+missing.length;}
-setTimeout(step,100);
+setTimeout(step,200);
 </script></body></html>

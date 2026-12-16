@@ -37,8 +37,8 @@ def inst_token(f):
     return "Instrument_drum" if f == 16 else f"Instrument_{pretty_midi.program_to_instrument_name(8 * f)}"
 
 
-def edited_description(src_desc, item):
-    """Split the source description per bar and apply the plan targets."""
+def edited_description(src_desc, item, no_chords=False):
+    """Split the source description per bar and apply the plan targets (revision R4: optionally drop chords)."""
     bars, cur = [], None
     for tok in src_desc:
         if tok.startswith(f"{BAR_KEY}_"):
@@ -57,7 +57,7 @@ def edited_description(src_desc, item):
         vel = [t for t in toks if t.startswith("Mean Velocity_")] or ["Mean Velocity_0"]
         pit = [t for t in toks if t.startswith("Mean Pitch_")] or ["Mean Pitch_0"]
         dur = [t for t in toks if t.startswith("Mean Duration_")] or ["Mean Duration_0"]
-        chords = [t for t in toks if t.startswith("Chord_")]
+        chords = [] if no_chords else [t for t in toks if t.startswith("Chord_")]
         if tg["pitch"] is not None:
             pit = [f"Mean Pitch_{tg['pitch']}"]
         inst = [] if tg["empty"] else [inst_token(f) for f in tg["fams"]]
@@ -128,6 +128,7 @@ def main():
     ap.add_argument("--max_length", type=int, default=16000)  # FIGARO default max_iter
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--no_chords", action="store_true", help="revision R4: remove the chord tokens of the description")
     a = ap.parse_args()
     torch.manual_seed(a.seed)
     model, _ = load_model(a.checkpoint)
@@ -147,7 +148,7 @@ def main():
         for it in chunk:
             if it["src"] not in desc_cache:
                 desc_cache[it["src"]] = InputRepresentation(it["src"], strict=False).get_description()
-            d = edited_description(desc_cache[it["src"]], it)
+            d = edited_description(desc_cache[it["src"]], it, a.no_chords)
             enc = DESC.encode([BOS_TOKEN] + d + [EOS_TOKEN])
             assert DESC.to_i("<unk>") not in enc[1:-1], f"unknown description token in {it['id']}: {[t for t, e in zip(d, enc[1:-1]) if e == DESC.to_i('<unk>')][:5]}"
             barflag = [1 if t.startswith(f"{BAR_KEY}_") else 0 for t in d]

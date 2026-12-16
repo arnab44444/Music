@@ -36,3 +36,23 @@ humanizer_academic.rar
 
 # frozen case files are released (cited in the paper's Data availability statement)
 !data/dataset/cases*.pkl
+
+# the manuscript is NOT public: keep only analysis code and result CSVs from tahc/paper
+tahc/paper/*
+!tahc/paper/*.py
+!tahc/paper/followup_tests.csv
+!tahc/paper/scale_tests.csv
+!tahc/paper/revision/
+tahc/paper/revision/*
+!tahc/paper/revision/*.csv
+!tahc/paper/revision/*.json
+!tahc/paper/revision/tiefix/
+tahc/paper/revision/tiefix/*
+!tahc/paper/revision/tiefix/*.csv
+
+# never publish manuscript builds saved at the repository root (e.g. an Overleaf download)
+/main.pdf
+/*.tex
+/*.bbl
+/*.docx
+/tahc_ijmir*

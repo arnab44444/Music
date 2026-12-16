@@ -60,7 +60,8 @@ class AuxHeads(torch.nn.Module):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--variant", required=True, choices=["static", "section", "lookahead", "btc", "gated", "fullplan"])
+    ap.add_argument("--variant", required=True, choices=["static", "section", "lookahead", "btc", "gated", "fullplan",
+                                                                 "gated1", "gated4", "btcend"])
     ap.add_argument("--arch", default="transformer", choices=["transformer", "lstm"])
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--data", default="E:/music/data/dataset")

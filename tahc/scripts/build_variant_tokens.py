@@ -45,8 +45,11 @@ def main():
     ap.add_argument("--variants", default="gated,fullplan")
     ap.add_argument("--splits", default="train,valid,test")
     ap.add_argument("--check", default="", help="re-encode this existing variant and compare")
+    ap.add_argument("--out", default="", help="directory for new token files (default: --data)")
     a = ap.parse_args()
     d = Path(a.data)
+    out = Path(a.out) if a.out else d
+    out.mkdir(parents=True, exist_ok=True)
     for split in a.splits.split(","):
         pieces = pickle.load(open(d / f"pieces_{split}.pkl", "rb"))
         if a.check:
@@ -59,7 +62,7 @@ def main():
         for v in a.variants.split(","):
             z = encode_split(pieces, v)
             z["ids"] = z["ids"].astype(np.int16)
-            np.savez_compressed(d / f"tok_{v}_{split}.npz", **z)
+            np.savez_compressed(out / f"tok_{v}_{split}.npz", **z)
             print(f"{v}/{split}: {len(z['ids'])} tokens, {len(z['offsets']) - 1} pieces", flush=True)
 
 

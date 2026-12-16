@@ -96,6 +96,16 @@ T4 fp16; large s1/s2 NLL computed locally), h64, POP909, segmentation sensitivit
 gated/fullplan/lookaheadcfg x 3 seeds, CFG w* = 2 chosen on validation (outputs/cfg_choice.json)
 and test evals `outputs/eval/transformer_lookaheadcfg_s*_w2`, replication LSTM s0-2 and
 Transformer s0-2 (s2 local). Nothing is running. Next: analysis, figures, manuscript (§9).
+2026-12-12: target journal chosen: IJMIR (Springer, hybrid, free route). The first full manuscript draft
+is `tahc/paper/tahc_ijmir.tex` / `.pdf` (Springer Nature template, iicol, 13 pages incl. references).
+Number sources and open TODOs: `tahc/paper/NUMBERS_SOURCE.md`. Journal rules: `tahc/journal/ijmir/`.
+
+2026-12-13: revision experiments R1-R8 done (protocol in `tahc/docs/research_design.md`); second-round review
+`tahc/paper/revision/review_round2.md` and ready-to-apply `tahc/paper/revision/REVISION_PLAN.md`. Key change: the
+END-only control shows that plan-end awareness comes mostly from the END marker, anticipation from next-section
+content (confirmed on fresh cases). 2026-12-16: revision applied to the manuscript (backup in `tahc/paper/revision/pre_revision_backup/`);
+revision outputs are in `tahc/outputs/revision/`; audits pass (0 table mismatches).
+
 ## 8. Main findings so far
 
 - C1 vs C0: large, significant gains in adherence and transition sharpness; holds at 3M-59M.

@@ -1,0 +1,4 @@
+run,nll_t4,nll_rtx,diff
+transformer_gated_s0,0.48512,0.48652,-0.0014
+transformer_lookahead_s0,0.48565,0.48526,0.00039
+transformer_section_s0,0.48362,0.48303,0.00059

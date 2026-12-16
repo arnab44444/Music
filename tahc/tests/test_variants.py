@@ -87,3 +87,47 @@ def test_cfg_control_mask_separates_plan_from_music():
         assert (t >= VOCAB.music_end) == is_ctrl, name
         if VOCAB.generable[t]:
             assert t < VOCAB.music_end
+
+
+# ---- revision variants (docs/research_design.md, 2026-12-13) ----
+from tahc.tokenizer import GATED, REVISION_VARIANTS  # noqa: E402
+
+
+def test_gated_original_unchanged():
+    assert GATED["gated"] == GATE == 2
+
+
+@pytest.mark.parametrize("variant,gate", [("gated1", 1), ("gated4", 4)])
+def test_gate_width_variants(variant, gate):
+    plan = bar_plan(SECS, 24)
+    for b in range(24):
+        g, gm = bar_control_tokens(variant, plan, b)
+        la, lm = bar_control_tokens("lookahead", plan, b)
+        assert len(g) == CTRL_LEN[variant] == 9
+        if plan["btc"][b] <= gate:
+            assert g == la and gm == lm
+        else:
+            n = names(g)
+            assert n[4:8] == ["N_" + x[2:] for x in names(g)[0:4]] and n[8] == f"BTC_{gate + 1}"
+            assert gm[4] == gm[0]
+
+
+def test_btcend_block():
+    plan = bar_plan(SECS, 24)
+    for b in range(24):
+        g, gm = bar_control_tokens("btcend", plan, b)
+        bt, _ = bar_control_tokens("btc", plan, b)
+        la, lm = bar_control_tokens("lookahead", plan, b)
+        n = names(g)
+        assert len(g) == CTRL_LEN["btcend"] == 9
+        assert g[:4] == bt[:4] and g[8] == bt[4]          # same C block and the true BTC as btc
+        if b >= 12:                                        # last section: identical to lookahead (END block)
+            assert g == la and gm == lm and n[5] == "N_Den_END"
+        else:                                              # otherwise the N block only repeats C (no next content)
+            assert n[4:8] == ["N_" + x[2:] for x in n[0:4]] and gm[4] == gm[0]
+            assert "END" not in " ".join(n)
+
+
+@pytest.mark.parametrize("variant", REVISION_VARIANTS)
+def test_revision_training_header_equals_generation_header(variant, tmp_path):
+    test_training_header_equals_generation_header(variant, tmp_path)

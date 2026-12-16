@@ -5,7 +5,8 @@ import numpy as np
 
 from .tokenizer import VOCAB, header_len, plan_header_tokens
 
-CTRL_LEN = {"static": 0, "section": 4, "lookahead": 9, "btc": 5, "gated": 9, "fullplan": 5}
+CTRL_LEN = {"static": 0, "section": 4, "lookahead": 9, "btc": 5, "gated": 9, "fullplan": 5,
+            "gated1": 9, "gated4": 9, "btcend": 9}
 
 
 class TokenStore:

@@ -1,0 +1,361 @@
+[2026-12-13 18:16:05] confirm transformer_btcend_s0
+transformer_btcend_s0 real: 256 cases in 441s
+transformer_btcend_s0 swap: 256 cases in 296s
+transformer_btcend_s0 contrast: 256 cases in 234s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3277.754  3755.949  3645.895
+grammar_errors         0.273     0.004     0.004
+note_events         1257.656  1427.207  1382.387
+early_eos              0.000     0.000     0.000
+forced_bar             0.000     0.023     0.004
+tokens_in_bar         80.145    83.965    65.750
+eos_suppressed         0.012     0.031     0.098
+den_acc                0.216     0.424     0.369
+den_acc1               0.540     0.832     0.748
+poly_acc1              0.910     0.832     0.798
+poly_acc               0.550     0.443     0.405
+reg_acc1               0.835     0.755     0.682
+reg_acc                0.511     0.409     0.349
+inst_f1                0.983     0.955     0.920
+inst_forbidden         0.028     0.094     0.215
+empty_bar_ratio        0.006     0.003     0.005
+pc_entropy             2.393     2.522     2.612
+scale_consistency      0.969     0.973     0.970
+bar_pc_entropy         1.697     1.778     1.700
+bar_pitch_range       28.490    33.711    32.626
+mean_ioi               1.754     1.978     2.005
+mean_dur               2.631     3.500     3.349
+groove_consistency     0.955     0.944     0.925
+[2026-12-13 18:32:20] confirm transformer_btcend_s1
+transformer_btcend_s1 real: 256 cases in 342s
+transformer_btcend_s1 swap: 256 cases in 289s
+transformer_btcend_s1 contrast: 256 cases in 239s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3005.312  3625.086  3419.434
+grammar_errors         0.000     0.000     0.094
+note_events         1129.559  1365.926  1281.770
+early_eos              0.000     0.000     0.000
+forced_bar             0.000     0.000     0.000
+tokens_in_bar         64.191    78.680    66.820
+eos_suppressed         0.047     0.039     0.160
+den_acc                0.223     0.410     0.362
+den_acc1               0.536     0.803     0.746
+poly_acc1              0.889     0.830     0.808
+poly_acc               0.569     0.431     0.411
+reg_acc1               0.817     0.775     0.698
+reg_acc                0.506     0.386     0.366
+inst_f1                0.981     0.956     0.904
+inst_forbidden         0.062     0.145     0.283
+empty_bar_ratio        0.008     0.002     0.006
+pc_entropy             2.333     2.520     2.542
+scale_consistency      0.980     0.971     0.971
+bar_pc_entropy         1.673     1.724     1.641
+bar_pitch_range       28.912    34.347    33.064
+mean_ioi               1.925     2.016     2.085
+mean_dur               2.898     3.643     3.539
+groove_consistency     0.938     0.928     0.920
+[2026-12-13 18:46:54] confirm transformer_btcend_s2
+transformer_btcend_s2 real: 256 cases in 366s
+transformer_btcend_s2 swap: 256 cases in 326s
+transformer_btcend_s2 contrast: 256 cases in 213s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            2935.539  3598.586  3446.395
+grammar_errors         0.000     0.000     0.000
+note_events         1094.711  1349.160  1281.992
+early_eos              0.000     0.000     0.000
+forced_bar             0.000     0.000     0.004
+tokens_in_bar         68.879    77.043    68.594
+eos_suppressed         0.062     0.039     0.117
+den_acc                0.230     0.414     0.384
+den_acc1               0.529     0.801     0.735
+poly_acc1              0.890     0.833     0.812
+poly_acc               0.525     0.411     0.422
+reg_acc1               0.799     0.761     0.674
+reg_acc                0.473     0.371     0.324
+inst_f1                0.985     0.957     0.925
+inst_forbidden         0.018     0.106     0.211
+empty_bar_ratio        0.009     0.002     0.005
+pc_entropy             2.335     2.463     2.560
+scale_consistency      0.978     0.979     0.974
+bar_pc_entropy         1.634     1.706     1.665
+bar_pitch_range       27.933    32.998    32.576
+mean_ioi               1.927     1.935     2.049
+mean_dur               3.021     3.540     3.431
+groove_consistency     0.949     0.940     0.919
+[2026-12-13 19:02:04] confirm transformer_btc_s0
+transformer_btc_s0 real: 256 cases in 354s
+transformer_btc_s0 swap: 256 cases in 294s
+transformer_btc_s0 contrast: 256 cases in 237s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            2934.996  3501.254  3385.133
+grammar_errors         0.000     0.000     0.004
+note_events         1161.801  1371.887  1319.793
+early_eos              0.000     0.000     0.000
+forced_bar             0.000     0.000     0.008
+tokens_in_bar          1.301     2.156     1.363
+eos_suppressed         0.160     0.145     0.230
+den_acc                0.205     0.405     0.360
+den_acc1               0.519     0.798     0.741
+poly_acc1              0.882     0.843     0.789
+poly_acc               0.538     0.421     0.406
+reg_acc1               0.822     0.752     0.710
+reg_acc                0.506     0.374     0.343
+inst_f1                0.987     0.957     0.923
+inst_forbidden         0.024     0.102     0.222
+empty_bar_ratio        0.007     0.002     0.003
+pc_entropy             2.361     2.474     2.572
+scale_consistency      0.978     0.975     0.969
+bar_pc_entropy         1.710     1.748     1.707
+bar_pitch_range       31.317    35.483    34.212
+mean_ioi               1.949     1.992     2.038
+mean_dur               2.903     3.411     3.495
+groove_consistency     0.952     0.943     0.934
+[2026-12-13 19:16:56] confirm transformer_btc_s1
+transformer_btc_s1 real: 256 cases in 400s
+transformer_btc_s1 swap: 256 cases in 251s
+transformer_btc_s1 contrast: 256 cases in 225s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            2924.734  3444.418  3321.062
+grammar_errors         0.000     0.000     0.016
+note_events         1163.113  1352.543  1302.719
+early_eos              0.000     0.000     0.000
+forced_bar             0.004     0.016     0.000
+tokens_in_bar          1.984     2.102     2.035
+eos_suppressed         0.332     0.312     0.473
+den_acc                0.230     0.434     0.419
+den_acc1               0.558     0.818     0.785
+poly_acc1              0.888     0.834     0.821
+poly_acc               0.553     0.422     0.420
+reg_acc1               0.823     0.755     0.716
+reg_acc                0.501     0.376     0.368
+inst_f1                0.978     0.957     0.928
+inst_forbidden         0.033     0.088     0.197
+empty_bar_ratio        0.005     0.002     0.005
+pc_entropy             2.370     2.521     2.561
+scale_consistency      0.976     0.978     0.974
+bar_pc_entropy         1.709     1.770     1.705
+bar_pitch_range       28.885    34.255    32.766
+mean_ioi               2.047     2.124     2.095
+mean_dur               2.781     3.696     3.478
+groove_consistency     0.941     0.933     0.922
+[2026-12-13 19:31:36] confirm transformer_btc_s2
+transformer_btc_s2 real: 256 cases in 355s
+transformer_btc_s2 swap: 256 cases in 278s
+transformer_btc_s2 contrast: 256 cases in 209s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            2646.629  3471.941  3334.387
+grammar_errors         0.004     0.000     0.012
+note_events         1023.062  1354.805  1287.379
+early_eos              0.000     0.000     0.000
+forced_bar             0.000     0.000     0.004
+tokens_in_bar          2.223     3.305     3.492
+eos_suppressed         0.266     0.215     0.324
+den_acc                0.222     0.389     0.381
+den_acc1               0.523     0.808     0.737
+poly_acc1              0.916     0.840     0.809
+poly_acc               0.588     0.427     0.412
+reg_acc1               0.807     0.750     0.685
+reg_acc                0.486     0.363     0.338
+inst_f1                0.986     0.961     0.931
+inst_forbidden         0.008     0.070     0.188
+empty_bar_ratio        0.008     0.002     0.003
+pc_entropy             2.369     2.537     2.574
+scale_consistency      0.980     0.977     0.977
+bar_pc_entropy         1.767     1.789     1.718
+bar_pitch_range       31.119    35.326    34.076
+mean_ioi               2.019     2.097     1.979
+mean_dur               3.230     3.634     3.344
+groove_consistency     0.941     0.928     0.921
+[2026-12-13 19:45:41] confirm transformer_gated1_s0
+transformer_gated1_s0 real: 256 cases in 393s
+transformer_gated1_s0 swap: 256 cases in 295s
+transformer_gated1_s0 contrast: 256 cases in 239s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3153.887  3682.258  3531.020
+grammar_errors         0.000     0.000     0.000
+note_events         1199.254  1391.496  1325.254
+early_eos              0.000     0.000     0.000
+forced_bar             0.000     0.000     0.000
+tokens_in_bar         94.914   103.312    98.152
+eos_suppressed         0.004     0.000     0.000
+den_acc                0.241     0.448     0.396
+den_acc1               0.566     0.854     0.772
+poly_acc1              0.909     0.876     0.833
+poly_acc               0.560     0.455     0.423
+reg_acc1               0.830     0.764     0.719
+reg_acc                0.512     0.378     0.366
+inst_f1                0.986     0.966     0.927
+inst_forbidden         0.015     0.077     0.197
+empty_bar_ratio        0.005     0.002     0.004
+pc_entropy             2.377     2.544     2.579
+scale_consistency      0.973     0.975     0.974
+bar_pc_entropy         1.664     1.741     1.679
+bar_pitch_range       27.998    32.709    31.453
+mean_ioi               2.089     1.952     2.025
+mean_dur               2.856     3.535     3.372
+groove_consistency     0.956     0.947     0.934
+[2026-12-13 20:01:13] confirm transformer_gated1_s1
+transformer_gated1_s1 real: 256 cases in 394s
+transformer_gated1_s1 swap: 256 cases in 322s
+transformer_gated1_s1 contrast: 256 cases in 265s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3224.637  3680.684  3534.926
+grammar_errors         0.000     0.000     0.000
+note_events         1237.883  1399.207  1328.527
+early_eos              0.000     0.000     0.000
+forced_bar             0.000     0.008     0.000
+tokens_in_bar         87.832    92.922    82.277
+eos_suppressed         0.000     0.000     0.000
+den_acc                0.224     0.439     0.394
+den_acc1               0.594     0.839     0.783
+poly_acc1              0.892     0.863     0.820
+poly_acc               0.518     0.435     0.416
+reg_acc1               0.806     0.799     0.703
+reg_acc                0.487     0.429     0.359
+inst_f1                0.980     0.964     0.922
+inst_forbidden         0.040     0.097     0.224
+empty_bar_ratio        0.010     0.002     0.004
+pc_entropy             2.337     2.509     2.554
+scale_consistency      0.976     0.976     0.973
+bar_pc_entropy         1.648     1.717     1.651
+bar_pitch_range       29.146    34.721    33.239
+mean_ioi               1.887     2.067     1.960
+mean_dur               2.591     3.578     3.296
+groove_consistency     0.936     0.936     0.914
+[2026-12-13 20:17:37] confirm transformer_gated1_s2
+transformer_gated1_s2 real: 256 cases in 347s
+transformer_gated1_s2 swap: 256 cases in 316s
+transformer_gated1_s2 contrast: 256 cases in 272s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3166.438  3662.129  3569.066
+grammar_errors         0.125     0.008     0.004
+note_events         1219.516  1381.281  1347.000
+early_eos              0.000     0.000     0.000
+forced_bar             0.000     0.000     0.004
+tokens_in_bar         78.230    87.406    79.062
+eos_suppressed         0.004     0.004     0.000
+den_acc                0.232     0.411     0.384
+den_acc1               0.547     0.808     0.742
+poly_acc1              0.873     0.831     0.811
+poly_acc               0.526     0.412     0.408
+reg_acc1               0.810     0.759     0.717
+reg_acc                0.504     0.378     0.344
+inst_f1                0.983     0.965     0.925
+inst_forbidden         0.028     0.095     0.209
+empty_bar_ratio        0.008     0.001     0.005
+pc_entropy             2.376     2.521     2.596
+scale_consistency      0.978     0.975     0.971
+bar_pc_entropy         1.705     1.765     1.730
+bar_pitch_range       28.586    33.322    32.675
+mean_ioi               1.894     1.937     1.956
+mean_dur               2.659     3.352     3.228
+groove_consistency     0.947     0.945     0.922
+[2026-12-13 20:33:17] confirm transformer_gated4_s0
+transformer_gated4_s0 real: 256 cases in 364s
+transformer_gated4_s0 swap: 256 cases in 285s
+transformer_gated4_s0 contrast: 256 cases in 242s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3294.168  3724.305  3654.035
+grammar_errors         0.008     0.000     0.000
+note_events         1271.742  1413.461  1394.016
+early_eos              0.000     0.000     0.000
+forced_bar             0.008     0.004     0.000
+tokens_in_bar         92.691    96.512    86.598
+eos_suppressed         0.000     0.035     0.094
+den_acc                0.214     0.436     0.374
+den_acc1               0.542     0.838     0.751
+poly_acc1              0.896     0.852     0.821
+poly_acc               0.566     0.451     0.443
+reg_acc1               0.835     0.774     0.699
+reg_acc                0.506     0.394     0.344
+inst_f1                0.986     0.960     0.918
+inst_forbidden         0.016     0.085     0.208
+empty_bar_ratio        0.009     0.001     0.005
+pc_entropy             2.402     2.575     2.590
+scale_consistency      0.975     0.969     0.969
+bar_pc_entropy         1.681     1.718     1.674
+bar_pitch_range       28.731    33.388    32.723
+mean_ioi               1.744     1.949     1.925
+mean_dur               2.689     3.576     3.304
+groove_consistency     0.956     0.948     0.933
+[2026-12-13 20:48:11] confirm transformer_gated4_s1
+transformer_gated4_s1 real: 256 cases in 391s
+transformer_gated4_s1 swap: 256 cases in 294s
+transformer_gated4_s1 contrast: 256 cases in 238s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3109.395  3647.098  3490.965
+grammar_errors         0.004     0.016     0.004
+note_events         1187.688  1388.727  1318.992
+early_eos              0.000     0.000     0.000
+forced_bar             0.008     0.000     0.004
+tokens_in_bar         80.844    94.980    75.844
+eos_suppressed         0.000     0.008     0.066
+den_acc                0.253     0.454     0.385
+den_acc1               0.573     0.855     0.770
+poly_acc1              0.884     0.857     0.801
+poly_acc               0.548     0.428     0.411
+reg_acc1               0.814     0.766     0.686
+reg_acc                0.499     0.396     0.323
+inst_f1                0.983     0.957     0.903
+inst_forbidden         0.027     0.108     0.268
+empty_bar_ratio        0.009     0.004     0.004
+pc_entropy             2.375     2.486     2.590
+scale_consistency      0.977     0.981     0.970
+bar_pc_entropy         1.741     1.741     1.713
+bar_pitch_range       29.769    34.149    33.209
+mean_ioi               2.223     2.013     2.047
+mean_dur               2.999     3.633     3.459
+groove_consistency     0.941     0.935     0.920
+[2026-12-13 21:03:38] confirm transformer_gated4_s2
+transformer_gated4_s2 real: 256 cases in 389s
+transformer_gated4_s2 swap: 256 cases in 290s
+transformer_gated4_s2 contrast: 256 cases in 229s
+set                 contrast      real      swap
+case                 127.500   127.500   127.500
+gen_bars              32.000    32.000    32.000
+n_tokens            3148.617  3677.082  3517.164
+grammar_errors         0.008     0.000     0.027
+note_events         1197.613  1383.062  1324.918
+early_eos              0.000     0.000     0.000
+forced_bar             0.004     0.000     0.000
+tokens_in_bar         83.484    82.094    75.066
+eos_suppressed         0.004     0.008     0.027
+den_acc                0.239     0.463     0.372
+den_acc1               0.546     0.849     0.764
+poly_acc1              0.886     0.839     0.798
+poly_acc               0.517     0.433     0.406
+reg_acc1               0.825     0.769     0.673
+reg_acc                0.529     0.397     0.324
+inst_f1                0.989     0.962     0.914
+inst_forbidden         0.023     0.089     0.241
+empty_bar_ratio        0.008     0.001     0.003
+pc_entropy             2.315     2.491     2.545
+scale_consistency      0.981     0.978     0.981
+bar_pc_entropy         1.673     1.770     1.760
+bar_pitch_range       28.702    33.806    32.949
+mean_ioi               1.877     1.871     1.987
+mean_dur               2.683     3.471     3.242
+groove_consistency     0.953     0.941     0.923
+[2026-12-13 21:18:50] CONFIRM QUEUE DONE
